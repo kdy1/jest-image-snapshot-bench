@@ -1,0 +1,96 @@
+
+===== round 0 (warmup) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.743 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 1 (warmup) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.632 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 2 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        3.987 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 3 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.908 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 4 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.961 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 5 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.951 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 6 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.864 s, estimated 2 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 7 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.846 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 8 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.858 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 9 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.915 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 10 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.896 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 11 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        1.895 s, estimated 4 s
+Ran all test suites matching /tests/mismatch/.

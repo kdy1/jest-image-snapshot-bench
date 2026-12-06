@@ -1,0 +1,96 @@
+
+===== round 0 (warmup) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.3 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 1 (warmup) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.331 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 2 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.304 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 3 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.334 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 4 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.266 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 5 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.307 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 6 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.329 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 7 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.333 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 8 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.323 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 9 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.276 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 10 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.318 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.
+
+===== round 11 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        0.306 s, estimated 1 s
+Ran all test suites matching /tests/match-reencoded/.

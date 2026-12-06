@@ -1,0 +1,91 @@
+== 2026-12-05T16:26:17Z load: 1.17 1.11 1.24 max-cpu: 6.1
+== 2026-12-05T16:26:17.250Z compression round 0 load 1.17 1.11 1.24 max-cpu 66.6
+compression round 0 (warmup) mismatch-child-stock: 2.020 s
+compression round 0 (warmup) mismatch-child-anyformat-none: 1.917 s
+compression round 0 (warmup) mismatch-child-anyformat-fastest: 1.423 s
+compression round 0 (warmup) mismatch-child-anyformat-fast: 1.051 s
+compression round 0 (warmup) mismatch-child-anyformat-balanced: 1.215 s
+compression round 0 (warmup) mismatch-child-anyformat-high: 3.610 s
+== 2026-12-05T16:26:28.506Z compression round 1 load 2.19 1.32 1.31 max-cpu 6.1
+compression round 1 (warmup) mismatch-child-anyformat-none: 1.827 s
+compression round 1 (warmup) mismatch-child-anyformat-fastest: 1.196 s
+compression round 1 (warmup) mismatch-child-anyformat-fast: 1.120 s
+compression round 1 (warmup) mismatch-child-anyformat-balanced: 1.282 s
+compression round 1 (warmup) mismatch-child-anyformat-high: 3.450 s
+compression round 1 (warmup) mismatch-child-stock: 2.078 s
+== 2026-12-05T16:26:39.713Z compression round 2 load 3.24 1.60 1.40 max-cpu 6.1
+compression round 2 mismatch-child-anyformat-fastest: 1.115 s
+compression round 2 mismatch-child-anyformat-fast: 1.098 s
+compression round 2 mismatch-child-anyformat-balanced: 1.504 s
+compression round 2 mismatch-child-anyformat-high: 4.006 s
+compression round 2 mismatch-child-stock: 2.519 s
+compression round 2 mismatch-child-anyformat-none: 4.148 s
+== 2026-12-05T16:26:54.117Z compression round 3 load 4.05 1.83 1.48 max-cpu 15.4
+compression round 3 mismatch-child-anyformat-fast: 1.211 s
+compression round 3 mismatch-child-anyformat-balanced: 1.514 s
+compression round 3 mismatch-child-anyformat-high: 4.169 s
+compression round 3 mismatch-child-stock: 2.602 s
+compression round 3 mismatch-child-anyformat-none: 2.088 s
+compression round 3 mismatch-child-anyformat-fastest: 1.352 s
+== 2026-12-05T16:27:07.114Z compression round 4 load 5.62 2.28 1.63 max-cpu 6.1
+compression round 4 mismatch-child-anyformat-balanced: 1.474 s
+compression round 4 mismatch-child-anyformat-high: 3.904 s
+compression round 4 mismatch-child-stock: 2.457 s
+compression round 4 mismatch-child-anyformat-none: 2.128 s
+compression round 4 mismatch-child-anyformat-fastest: 1.275 s
+compression round 4 mismatch-child-anyformat-fast: 1.300 s
+== 2026-12-05T16:27:19.696Z compression round 5 load 10.17 3.40 2.01 max-cpu 6.1
+compression round 5 mismatch-child-anyformat-high: 4.017 s
+compression round 5 mismatch-child-stock: 2.491 s
+compression round 5 mismatch-child-anyformat-none: 2.118 s
+compression round 5 mismatch-child-anyformat-fastest: 1.382 s
+compression round 5 mismatch-child-anyformat-fast: 1.218 s
+compression round 5 mismatch-child-anyformat-balanced: 1.541 s
+== 2026-12-05T16:27:32.587Z compression round 6 load 10.45 3.69 2.12 max-cpu 126
+compression round 6 mismatch-child-stock: 2.794 s
+compression round 6 mismatch-child-anyformat-none: 2.034 s
+compression round 6 mismatch-child-anyformat-fastest: 1.378 s
+compression round 6 mismatch-child-anyformat-fast: 1.291 s
+compression round 6 mismatch-child-anyformat-balanced: 1.471 s
+compression round 6 mismatch-child-anyformat-high: 3.953 s
+== 2026-12-05T16:27:45.683Z compression round 7 load 10.27 3.98 2.24 max-cpu 6.1
+compression round 7 mismatch-child-anyformat-none: 1.976 s
+compression round 7 mismatch-child-anyformat-fastest: 1.331 s
+compression round 7 mismatch-child-anyformat-fast: 1.193 s
+compression round 7 mismatch-child-anyformat-balanced: 1.380 s
+compression round 7 mismatch-child-anyformat-high: 3.922 s
+compression round 7 mismatch-child-stock: 2.481 s
+== 2026-12-05T16:27:58.009Z compression round 8 load 9.99 4.13 2.30 max-cpu 6.1
+compression round 8 mismatch-child-anyformat-fastest: 1.163 s
+compression round 8 mismatch-child-anyformat-fast: 1.205 s
+compression round 8 mismatch-child-anyformat-balanced: 1.467 s
+compression round 8 mismatch-child-anyformat-high: 4.050 s
+compression round 8 mismatch-child-stock: 2.875 s
+compression round 8 mismatch-child-anyformat-none: 2.060 s
+== 2026-12-05T16:28:10.960Z compression round 9 load 9.70 4.35 2.41 max-cpu 6.1
+compression round 9 mismatch-child-anyformat-fast: 1.424 s
+compression round 9 mismatch-child-anyformat-balanced: 1.455 s
+compression round 9 mismatch-child-anyformat-high: 3.905 s
+compression round 9 mismatch-child-stock: 2.443 s
+compression round 9 mismatch-child-anyformat-none: 2.037 s
+compression round 9 mismatch-child-anyformat-fastest: 1.452 s
+== 2026-12-05T16:28:23.754Z compression round 10 load 9.66 4.52 2.48 max-cpu 6.1
+compression round 10 mismatch-child-anyformat-balanced: 1.472 s
+compression round 10 mismatch-child-anyformat-high: 3.875 s
+compression round 10 mismatch-child-stock: 2.569 s
+compression round 10 mismatch-child-anyformat-none: 2.046 s
+compression round 10 mismatch-child-anyformat-fastest: 1.259 s
+compression round 10 mismatch-child-anyformat-fast: 1.298 s
+== 2026-12-05T16:28:36.406Z compression round 11 load 10.24 4.89 2.64 max-cpu 6.1
+compression round 11 mismatch-child-anyformat-high: 3.939 s
+compression round 11 mismatch-child-stock: 2.691 s
+compression round 11 mismatch-child-anyformat-none: 2.008 s
+compression round 11 mismatch-child-anyformat-fastest: 1.358 s
+compression round 11 mismatch-child-anyformat-fast: 1.197 s
+compression round 11 mismatch-child-anyformat-balanced: 1.398 s
+compression	mismatch-child-stock	mean 2.592	median 2.544	sd 0.149	min 2.443	max 2.875
+compression	mismatch-child-anyformat-none	mean 2.264	median 2.053	sd 0.663	min 1.976	max 4.148
+compression	mismatch-child-anyformat-fastest	mean 1.306	median 1.341	sd 0.104	min 1.115	max 1.452
+compression	mismatch-child-anyformat-fast	mean 1.244	median 1.215	sd 0.088	min 1.098	max 1.424
+compression	mismatch-child-anyformat-balanced	mean 1.468	median 1.472	sd 0.049	min 1.380	max 1.541
+compression	mismatch-child-anyformat-high	mean 3.974	median 3.946	sd 0.089	min 3.875	max 4.169

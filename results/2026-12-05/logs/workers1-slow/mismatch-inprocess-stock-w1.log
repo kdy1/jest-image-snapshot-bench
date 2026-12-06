@@ -1,0 +1,40 @@
+
+===== round 0 (warmup) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        336.32 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 1 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        339.395 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 2 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        334.925 s, estimated 340 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 3 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        338.734 s
+Ran all test suites matching /tests/mismatch/.
+
+===== round 4 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   0 total
+Time:        338.861 s, estimated 339 s
+Ran all test suites matching /tests/mismatch/.

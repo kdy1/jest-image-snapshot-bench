@@ -1,0 +1,11 @@
+{
+  "name": "jis-bench-capture",
+  "private": true,
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

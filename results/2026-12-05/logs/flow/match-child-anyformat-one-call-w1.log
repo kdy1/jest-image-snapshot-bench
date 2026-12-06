@@ -1,0 +1,96 @@
+
+===== round 0 (warmup) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.817 s
+Ran all test suites matching /tests/match/.
+
+===== round 1 (warmup) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.854 s
+Ran all test suites matching /tests/match/.
+
+===== round 2 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.825 s
+Ran all test suites matching /tests/match/.
+
+===== round 3 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.816 s
+Ran all test suites matching /tests/match/.
+
+===== round 4 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.839 s
+Ran all test suites matching /tests/match/.
+
+===== round 5 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.845 s
+Ran all test suites matching /tests/match/.
+
+===== round 6 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.84 s
+Ran all test suites matching /tests/match/.
+
+===== round 7 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.832 s
+Ran all test suites matching /tests/match/.
+
+===== round 8 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.87 s
+Ran all test suites matching /tests/match/.
+
+===== round 9 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.822 s
+Ran all test suites matching /tests/match/.
+
+===== round 10 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.816 s
+Ran all test suites matching /tests/match/.
+
+===== round 11 (measured) =====
+
+Test Suites: 8 passed, 8 total
+Tests:       64 passed, 64 total
+Snapshots:   64 passed, 64 total
+Time:        1.868 s
+Ran all test suites matching /tests/match/.

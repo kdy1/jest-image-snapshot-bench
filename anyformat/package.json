@@ -1,0 +1,13 @@
+{
+  "name": "jis-bench-anyformat",
+  "private": true,
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@swc/anyformat-image": "0.2.0",
+    "jest": "30.5.2",
+    "jest-image-snapshot": "6.5.2"
+  }
+}

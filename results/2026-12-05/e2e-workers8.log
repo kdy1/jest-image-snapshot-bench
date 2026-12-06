@@ -1,0 +1,221 @@
+== 2026-12-05T14:55:07Z load: 1.81 1.65 1.58 max-cpu: 6.2
+== 2026-12-05T14:55:07.745Z workers8 round 0 load 1.81 1.65 1.58 max-cpu 50.0
+workers8 round 0 (warmup) match-child-stock: 1.155 s
+workers8 round 0 (warmup) match-child-anyformat: 0.523 s
+workers8 round 0 (warmup) match-inprocess-stock: 7.392 s
+workers8 round 0 (warmup) match-inprocess-anyformat: 0.330 s
+workers8 round 0 (warmup) match-reencoded-child-stock: 1.169 s
+workers8 round 0 (warmup) match-reencoded-child-anyformat: 0.711 s
+workers8 round 0 (warmup) match-reencoded-child-anyformat-rayon1: 0.645 s
+workers8 round 0 (warmup) match-reencoded-inprocess-stock: 9.430 s
+workers8 round 0 (warmup) match-reencoded-inprocess-anyformat: 0.403 s
+workers8 round 0 (warmup) match-reencoded-inprocess-anyformat-rayon1: 0.428 s
+workers8 round 0 (warmup) mismatch-child-stock: 2.560 s
+workers8 round 0 (warmup) mismatch-child-anyformat: 1.385 s
+workers8 round 0 (warmup) mismatch-child-anyformat-rayon1: 1.311 s
+workers8 round 0 (warmup) mismatch-inprocess-stock: 64.336 s
+workers8 round 0 (warmup) mismatch-inprocess-anyformat: 0.748 s
+workers8 round 0 (warmup) mismatch-inprocess-anyformat-rayon1: 0.890 s
+== 2026-12-05T14:56:41.174Z workers8 round 1 load 6.34 3.26 2.16 max-cpu 6.2
+workers8 round 1 (warmup) match-child-anyformat: 0.564 s
+workers8 round 1 (warmup) match-inprocess-stock: 9.018 s
+workers8 round 1 (warmup) match-inprocess-anyformat: 0.331 s
+workers8 round 1 (warmup) match-reencoded-child-stock: 1.358 s
+workers8 round 1 (warmup) match-reencoded-child-anyformat: 0.673 s
+workers8 round 1 (warmup) match-reencoded-child-anyformat-rayon1: 0.726 s
+workers8 round 1 (warmup) match-reencoded-inprocess-stock: 9.328 s
+workers8 round 1 (warmup) match-reencoded-inprocess-anyformat: 0.404 s
+workers8 round 1 (warmup) match-reencoded-inprocess-anyformat-rayon1: 0.448 s
+workers8 round 1 (warmup) mismatch-child-stock: 2.589 s
+workers8 round 1 (warmup) mismatch-child-anyformat: 1.404 s
+workers8 round 1 (warmup) mismatch-child-anyformat-rayon1: 1.446 s
+workers8 round 1 (warmup) mismatch-inprocess-stock: 65.870 s
+workers8 round 1 (warmup) mismatch-inprocess-anyformat: 0.980 s
+workers8 round 1 (warmup) mismatch-inprocess-anyformat-rayon1: 0.952 s
+workers8 round 1 (warmup) match-child-stock: 1.273 s
+== 2026-12-05T14:58:18.550Z workers8 round 2 load 7.76 4.59 2.75 max-cpu 6.2
+workers8 round 2 match-inprocess-stock: 9.470 s
+workers8 round 2 match-inprocess-anyformat: 0.332 s
+workers8 round 2 match-reencoded-child-stock: 1.318 s
+workers8 round 2 match-reencoded-child-anyformat: 0.704 s
+workers8 round 2 match-reencoded-child-anyformat-rayon1: 0.725 s
+workers8 round 2 match-reencoded-inprocess-stock: 9.277 s
+workers8 round 2 match-reencoded-inprocess-anyformat: 0.411 s
+workers8 round 2 match-reencoded-inprocess-anyformat-rayon1: 0.453 s
+workers8 round 2 mismatch-child-stock: 2.491 s
+workers8 round 2 mismatch-child-anyformat: 1.218 s
+workers8 round 2 mismatch-child-anyformat-rayon1: 1.322 s
+workers8 round 2 mismatch-inprocess-stock: 64.794 s
+workers8 round 2 mismatch-inprocess-anyformat: 0.863 s
+workers8 round 2 mismatch-inprocess-anyformat-rayon1: 0.788 s
+workers8 round 2 match-child-stock: 1.301 s
+workers8 round 2 match-child-anyformat: 0.585 s
+== 2026-12-05T14:59:54.616Z workers8 round 3 load 7.75 5.50 3.26 max-cpu 6.2
+workers8 round 3 match-inprocess-anyformat: 0.358 s
+workers8 round 3 match-reencoded-child-stock: 1.468 s
+workers8 round 3 match-reencoded-child-anyformat: 0.868 s
+workers8 round 3 match-reencoded-child-anyformat-rayon1: 0.774 s
+workers8 round 3 match-reencoded-inprocess-stock: 9.679 s
+workers8 round 3 match-reencoded-inprocess-anyformat: 0.400 s
+workers8 round 3 match-reencoded-inprocess-anyformat-rayon1: 0.453 s
+workers8 round 3 mismatch-child-stock: 2.542 s
+workers8 round 3 mismatch-child-anyformat: 1.328 s
+workers8 round 3 mismatch-child-anyformat-rayon1: 1.279 s
+workers8 round 3 mismatch-inprocess-stock: 65.009 s
+workers8 round 3 mismatch-inprocess-anyformat: 0.780 s
+workers8 round 3 mismatch-inprocess-anyformat-rayon1: 1.003 s
+workers8 round 3 match-child-stock: 1.282 s
+workers8 round 3 match-child-anyformat: 0.607 s
+workers8 round 3 match-inprocess-stock: 8.887 s
+== 2026-12-05T15:01:31.346Z workers8 round 4 load 7.55 6.10 3.70 max-cpu 6.2
+workers8 round 4 match-reencoded-child-stock: 1.363 s
+workers8 round 4 match-reencoded-child-anyformat: 0.707 s
+workers8 round 4 match-reencoded-child-anyformat-rayon1: 0.813 s
+workers8 round 4 match-reencoded-inprocess-stock: 10.547 s
+workers8 round 4 match-reencoded-inprocess-anyformat: 0.394 s
+workers8 round 4 match-reencoded-inprocess-anyformat-rayon1: 0.427 s
+workers8 round 4 mismatch-child-stock: 2.506 s
+workers8 round 4 mismatch-child-anyformat: 1.278 s
+workers8 round 4 mismatch-child-anyformat-rayon1: 1.286 s
+workers8 round 4 mismatch-inprocess-stock: 68.000 s
+workers8 round 4 mismatch-inprocess-anyformat: 0.843 s
+workers8 round 4 mismatch-inprocess-anyformat-rayon1: 0.891 s
+workers8 round 4 match-child-stock: 1.340 s
+workers8 round 4 match-child-anyformat: 0.580 s
+workers8 round 4 match-inprocess-stock: 8.976 s
+workers8 round 4 match-inprocess-anyformat: 0.337 s
+== 2026-12-05T15:03:11.644Z workers8 round 5 load 7.37 6.55 4.11 max-cpu 6.2
+workers8 round 5 match-reencoded-child-anyformat: 0.685 s
+workers8 round 5 match-reencoded-child-anyformat-rayon1: 0.827 s
+workers8 round 5 match-reencoded-inprocess-stock: 9.674 s
+workers8 round 5 match-reencoded-inprocess-anyformat: 0.417 s
+workers8 round 5 match-reencoded-inprocess-anyformat-rayon1: 0.457 s
+workers8 round 5 mismatch-child-stock: 2.592 s
+workers8 round 5 mismatch-child-anyformat: 1.194 s
+workers8 round 5 mismatch-child-anyformat-rayon1: 1.438 s
+workers8 round 5 mismatch-inprocess-stock: 65.066 s
+workers8 round 5 mismatch-inprocess-anyformat: 0.749 s
+workers8 round 5 mismatch-inprocess-anyformat-rayon1: 0.902 s
+workers8 round 5 match-child-stock: 1.373 s
+workers8 round 5 match-child-anyformat: 0.582 s
+workers8 round 5 match-inprocess-stock: 9.223 s
+workers8 round 5 match-inprocess-anyformat: 0.332 s
+workers8 round 5 match-reencoded-child-stock: 1.347 s
+== 2026-12-05T15:04:48.515Z workers8 round 6 load 7.45 6.82 4.46 max-cpu 6.2
+workers8 round 6 match-reencoded-child-anyformat-rayon1: 0.699 s
+workers8 round 6 match-reencoded-inprocess-stock: 9.251 s
+workers8 round 6 match-reencoded-inprocess-anyformat: 0.410 s
+workers8 round 6 match-reencoded-inprocess-anyformat-rayon1: 0.464 s
+workers8 round 6 mismatch-child-stock: 2.602 s
+workers8 round 6 mismatch-child-anyformat: 1.417 s
+workers8 round 6 mismatch-child-anyformat-rayon1: 1.399 s
+workers8 round 6 mismatch-inprocess-stock: 66.497 s
+workers8 round 6 mismatch-inprocess-anyformat: 0.955 s
+workers8 round 6 mismatch-inprocess-anyformat-rayon1: 0.938 s
+workers8 round 6 match-child-stock: 1.335 s
+workers8 round 6 match-child-anyformat: 0.599 s
+workers8 round 6 match-inprocess-stock: 9.423 s
+workers8 round 6 match-inprocess-anyformat: 0.335 s
+workers8 round 6 match-reencoded-child-stock: 1.306 s
+workers8 round 6 match-reencoded-child-anyformat: 0.706 s
+== 2026-12-05T15:06:26.867Z workers8 round 7 load 7.37 6.94 4.73 max-cpu 6.2
+workers8 round 7 match-reencoded-inprocess-stock: 9.793 s
+workers8 round 7 match-reencoded-inprocess-anyformat: 0.403 s
+workers8 round 7 match-reencoded-inprocess-anyformat-rayon1: 0.455 s
+workers8 round 7 mismatch-child-stock: 2.529 s
+workers8 round 7 mismatch-child-anyformat: 1.334 s
+workers8 round 7 mismatch-child-anyformat-rayon1: 1.418 s
+workers8 round 7 mismatch-inprocess-stock: 66.140 s
+workers8 round 7 mismatch-inprocess-anyformat: 0.780 s
+workers8 round 7 mismatch-inprocess-anyformat-rayon1: 0.970 s
+workers8 round 7 match-child-stock: 1.451 s
+workers8 round 7 match-child-anyformat: 0.638 s
+workers8 round 7 match-inprocess-stock: 8.894 s
+workers8 round 7 match-inprocess-anyformat: 0.335 s
+workers8 round 7 match-reencoded-child-stock: 1.366 s
+workers8 round 7 match-reencoded-child-anyformat: 0.697 s
+workers8 round 7 match-reencoded-child-anyformat-rayon1: 0.726 s
+== 2026-12-05T15:08:04.815Z workers8 round 8 load 7.08 7.17 5.05 max-cpu 6.2
+workers8 round 8 match-reencoded-inprocess-anyformat: 0.437 s
+workers8 round 8 match-reencoded-inprocess-anyformat-rayon1: 0.457 s
+workers8 round 8 mismatch-child-stock: 2.581 s
+workers8 round 8 mismatch-child-anyformat: 1.325 s
+workers8 round 8 mismatch-child-anyformat-rayon1: 1.440 s
+workers8 round 8 mismatch-inprocess-stock: 66.858 s
+workers8 round 8 mismatch-inprocess-anyformat: 0.762 s
+workers8 round 8 mismatch-inprocess-anyformat-rayon1: 0.976 s
+workers8 round 8 match-child-stock: 1.169 s
+workers8 round 8 match-child-anyformat: 0.579 s
+workers8 round 8 match-inprocess-stock: 9.091 s
+workers8 round 8 match-inprocess-anyformat: 0.341 s
+workers8 round 8 match-reencoded-child-stock: 1.380 s
+workers8 round 8 match-reencoded-child-anyformat: 0.742 s
+workers8 round 8 match-reencoded-child-anyformat-rayon1: 0.768 s
+workers8 round 8 match-reencoded-inprocess-stock: 9.712 s
+== 2026-12-05T15:09:43.449Z workers8 round 9 load 7.82 7.34 5.33 max-cpu 6.2
+workers8 round 9 match-reencoded-inprocess-anyformat-rayon1: 0.426 s
+workers8 round 9 mismatch-child-stock: 2.514 s
+workers8 round 9 mismatch-child-anyformat: 1.313 s
+workers8 round 9 mismatch-child-anyformat-rayon1: 1.397 s
+workers8 round 9 mismatch-inprocess-stock: 68.004 s
+workers8 round 9 mismatch-inprocess-anyformat: 0.756 s
+workers8 round 9 mismatch-inprocess-anyformat-rayon1: 0.888 s
+workers8 round 9 match-child-stock: 1.297 s
+workers8 round 9 match-child-anyformat: 0.589 s
+workers8 round 9 match-inprocess-stock: 9.186 s
+workers8 round 9 match-inprocess-anyformat: 0.330 s
+workers8 round 9 match-reencoded-child-stock: 1.330 s
+workers8 round 9 match-reencoded-child-anyformat: 0.777 s
+workers8 round 9 match-reencoded-child-anyformat-rayon1: 0.710 s
+workers8 round 9 match-reencoded-inprocess-stock: 10.769 s
+workers8 round 9 match-reencoded-inprocess-anyformat: 0.406 s
+== 2026-12-05T15:11:24.154Z workers8 round 10 load 7.28 7.40 5.57 max-cpu 6.2
+workers8 round 10 mismatch-child-stock: 2.548 s
+workers8 round 10 mismatch-child-anyformat: 1.200 s
+workers8 round 10 mismatch-child-anyformat-rayon1: 1.290 s
+workers8 round 10 mismatch-inprocess-stock: 61.071 s
+workers8 round 10 mismatch-inprocess-anyformat: 0.872 s
+workers8 round 10 mismatch-inprocess-anyformat-rayon1: 0.954 s
+workers8 round 10 match-child-stock: 1.267 s
+workers8 round 10 match-child-anyformat: 0.600 s
+workers8 round 10 match-inprocess-stock: 9.242 s
+workers8 round 10 match-inprocess-anyformat: 0.330 s
+workers8 round 10 match-reencoded-child-stock: 1.354 s
+workers8 round 10 match-reencoded-child-anyformat: 0.672 s
+workers8 round 10 match-reencoded-child-anyformat-rayon1: 0.738 s
+workers8 round 10 match-reencoded-inprocess-stock: 9.855 s
+workers8 round 10 match-reencoded-inprocess-anyformat: 0.395 s
+workers8 round 10 match-reencoded-inprocess-anyformat-rayon1: 0.455 s
+== 2026-12-05T15:12:57.013Z workers8 round 11 load 8.28 7.70 5.84 max-cpu 50.0
+workers8 round 11 mismatch-child-anyformat: 1.293 s
+workers8 round 11 mismatch-child-anyformat-rayon1: 1.581 s
+workers8 round 11 mismatch-inprocess-stock: 63.777 s
+workers8 round 11 mismatch-inprocess-anyformat: 0.838 s
+workers8 round 11 mismatch-inprocess-anyformat-rayon1: 0.975 s
+workers8 round 11 match-child-stock: 1.507 s
+workers8 round 11 match-child-anyformat: 0.629 s
+workers8 round 11 match-inprocess-stock: 9.581 s
+workers8 round 11 match-inprocess-anyformat: 0.332 s
+workers8 round 11 match-reencoded-child-stock: 1.324 s
+workers8 round 11 match-reencoded-child-anyformat: 0.686 s
+workers8 round 11 match-reencoded-child-anyformat-rayon1: 0.712 s
+workers8 round 11 match-reencoded-inprocess-stock: 10.156 s
+workers8 round 11 match-reencoded-inprocess-anyformat: 0.396 s
+workers8 round 11 match-reencoded-inprocess-anyformat-rayon1: 0.440 s
+workers8 round 11 mismatch-child-stock: 2.581 s
+workers8	match-child-stock	mean 1.332	median 1.318	sd 0.095	min 1.169	max 1.507
+workers8	match-child-anyformat	mean 0.599	median 0.594	sd 0.021	min 0.579	max 0.638
+workers8	match-inprocess-stock	mean 9.197	median 9.205	sd 0.241	min 8.887	max 9.581
+workers8	match-inprocess-anyformat	mean 0.336	median 0.333	sd 0.008	min 0.330	max 0.358
+workers8	match-reencoded-child-stock	mean 1.356	median 1.350	sd 0.046	min 1.306	max 1.468
+workers8	match-reencoded-child-anyformat	mean 0.724	median 0.705	sd 0.059	min 0.672	max 0.868
+workers8	match-reencoded-child-anyformat-rayon1	mean 0.749	median 0.732	sd 0.044	min 0.699	max 0.827
+workers8	match-reencoded-inprocess-stock	mean 9.871	median 9.753	sd 0.493	min 9.251	max 10.769
+workers8	match-reencoded-inprocess-anyformat	mean 0.407	median 0.405	sd 0.013	min 0.394	max 0.437
+workers8	match-reencoded-inprocess-anyformat-rayon1	mean 0.449	median 0.454	sd 0.013	min 0.426	max 0.464
+workers8	mismatch-child-stock	mean 2.549	median 2.545	sd 0.039	min 2.491	max 2.602
+workers8	mismatch-child-anyformat	mean 1.290	median 1.303	sd 0.070	min 1.194	max 1.417
+workers8	mismatch-child-anyformat-rayon1	mean 1.385	median 1.398	sd 0.094	min 1.279	max 1.581
+workers8	mismatch-inprocess-stock	mean 65.522	median 65.603	sd 2.089	min 61.071	max 68.004
+workers8	mismatch-inprocess-anyformat	mean 0.820	median 0.809	sd 0.066	min 0.749	max 0.955
+workers8	mismatch-inprocess-anyformat-rayon1	mean 0.928	median 0.946	sd 0.063	min 0.788	max 1.003

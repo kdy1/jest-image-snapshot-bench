@@ -1,0 +1,24 @@
+== 2026-12-05T17:13:55Z load: 1.12 1.20 1.39 max-cpu: 6.1
+== 2026-12-05T17:13:55.345Z workers1-slow round 0 load 1.12 1.20 1.39 max-cpu 50.0
+workers1-slow round 0 (warmup) mismatch-inprocess-stock-w1: 336.504 s
+workers1-slow round 0 (warmup) mismatch-inprocess-anyformat-w1: 3.105 s
+workers1-slow round 0 (warmup) mismatch-inprocess-anyformat-rayon1-w1: 3.568 s
+== 2026-12-05T17:19:38.536Z workers1-slow round 1 load 1.04 1.11 1.29 max-cpu 6.1
+workers1-slow round 1 mismatch-inprocess-anyformat-w1: 3.044 s
+workers1-slow round 1 mismatch-inprocess-anyformat-rayon1-w1: 3.599 s
+workers1-slow round 1 mismatch-inprocess-stock-w1: 339.568 s
+== 2026-12-05T17:25:24.759Z workers1-slow round 2 load 1.08 1.08 1.21 max-cpu 6.1
+workers1-slow round 2 mismatch-inprocess-anyformat-rayon1-w1: 3.593 s
+workers1-slow round 2 mismatch-inprocess-stock-w1: 335.106 s
+workers1-slow round 2 mismatch-inprocess-anyformat-w1: 3.197 s
+== 2026-12-05T17:31:06.666Z workers1-slow round 3 load 1.06 1.12 1.18 max-cpu 6.1
+workers1-slow round 3 mismatch-inprocess-stock-w1: 338.912 s
+workers1-slow round 3 mismatch-inprocess-anyformat-w1: 3.055 s
+workers1-slow round 3 mismatch-inprocess-anyformat-rayon1-w1: 3.534 s
+== 2026-12-05T17:36:52.181Z workers1-slow round 4 load 1.12 1.14 1.17 max-cpu 6.1
+workers1-slow round 4 mismatch-inprocess-anyformat-w1: 3.043 s
+workers1-slow round 4 mismatch-inprocess-anyformat-rayon1-w1: 3.572 s
+workers1-slow round 4 mismatch-inprocess-stock-w1: 339.046 s
+workers1-slow	mismatch-inprocess-stock-w1	mean 338.158	median 338.979	sd 2.054	min 335.106	max 339.568
+workers1-slow	mismatch-inprocess-anyformat-w1	mean 3.085	median 3.049	sd 0.075	min 3.043	max 3.197
+workers1-slow	mismatch-inprocess-anyformat-rayon1-w1	mean 3.574	median 3.583	sd 0.030	min 3.534	max 3.599

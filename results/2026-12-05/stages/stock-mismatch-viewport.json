@@ -1,0 +1,112 @@
+{
+ "variant": "stock",
+ "scenario": "mismatch",
+ "kind": "viewport",
+ "cases": 24,
+ "rayonThreads": "default",
+ "flow": null,
+ "compression": "pngjs deflateLevel 9, Z_RLE, filterType 4",
+ "medianMsPerPass": {
+  "read-received": 267.8762425,
+  "read-baseline": 275.497309,
+  "compare": 243.090034,
+  "composite": 50.14596949999999,
+  "encode": 1260.0131915000002,
+  "base64": 3.456695,
+  "write": 10.3398565
+ },
+ "diffBytes": 26777339,
+ "passes": [
+  {
+   "read-received": 265.609021,
+   "read-baseline": 270.18708699999996,
+   "compare": 242.821318,
+   "composite": 48.68431100000001,
+   "encode": 1262.300593,
+   "base64": 3.5398260000000006,
+   "write": 12.395679
+  },
+  {
+   "read-received": 266.700645,
+   "read-baseline": 274.88657399999994,
+   "compare": 249.13884400000003,
+   "composite": 54.10790900000002,
+   "encode": 1280.7821339999998,
+   "base64": 3.724518,
+   "write": 7.5597330000000005
+  },
+  {
+   "read-received": 269.94988,
+   "read-baseline": 276.108044,
+   "compare": 243.39728300000004,
+   "composite": 48.011666999999996,
+   "encode": 1277.6188960000004,
+   "base64": 3.638534,
+   "write": 13.445096000000001
+  },
+  {
+   "read-received": 267.595262,
+   "read-baseline": 279.68138700000003,
+   "compare": 242.47872399999997,
+   "composite": 49.953223,
+   "encode": 1261.1984190000003,
+   "base64": 3.4833969999999996,
+   "write": 14.418284000000002
+  },
+  {
+   "read-received": 270.459673,
+   "read-baseline": 274.784426,
+   "compare": 242.341444,
+   "composite": 50.39773499999999,
+   "encode": 1258.827964,
+   "base64": 3.4549339999999993,
+   "write": 7.795115000000001
+  },
+  {
+   "read-received": 270.00622699999997,
+   "read-baseline": 277.369112,
+   "compare": 241.77671800000002,
+   "composite": 47.68177599999999,
+   "encode": 1243.005118,
+   "base64": 3.4584560000000004,
+   "write": 10.236844999999999
+  },
+  {
+   "read-received": 265.466469,
+   "read-baseline": 271.28968599999996,
+   "compare": 243.35875,
+   "composite": 54.031496000000004,
+   "encode": 1248.858545,
+   "base64": 3.381462,
+   "write": 9.972475999999999
+  },
+  {
+   "read-received": 268.15722300000004,
+   "read-baseline": 278.154468,
+   "compare": 244.031671,
+   "composite": 50.237697,
+   "encode": 1263.4809609999998,
+   "base64": 3.280793,
+   "write": 10.442868
+  },
+  {
+   "read-received": 274.253392,
+   "read-baseline": 274.76680100000004,
+   "compare": 245.016253,
+   "composite": 50.05424199999999,
+   "encode": 1247.3335710000001,
+   "base64": 3.2438349999999994,
+   "write": 11.978649999999998
+  },
+  {
+   "read-received": 266.631495,
+   "read-baseline": 277.07639400000005,
+   "compare": 242.55571600000002,
+   "composite": 51.530301,
+   "encode": 1246.4691679999999,
+   "base64": 3.1961569999999995,
+   "write": 7.75742
+  }
+ ],
+ "totalMsPerPass": 2110.4192980000003
+}

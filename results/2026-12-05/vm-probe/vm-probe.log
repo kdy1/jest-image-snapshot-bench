@@ -1,0 +1,35 @@
+== 2026-12-05T17:10:02Z load: 1.18 1.30 1.48 max-cpu: 6.1
+plain            loop     9.1 u8loop    11.3 math    13.5 read   111.6 pixelmatch    54.6 write   111.6
+plain            loop    11.3 u8loop    11.3 math    13.9 read    95.7 pixelmatch    54.8 write   104.5
+plain            loop     9.8 u8loop    11.0 math    14.2 read    87.9 pixelmatch    47.5 write   102.7
+vm-object        loop     9.8 u8loop    11.5 math  1679.6 read   978.5 pixelmatch   501.7 write  5396.0
+vm-object        loop     9.1 u8loop    10.9 math  1675.4 read   965.4 pixelmatch   493.3 write  5426.1
+vm-object        loop    10.5 u8loop    11.3 math  1691.2 read   940.6 pixelmatch   491.4 write  5442.7
+vm-proxy         loop     9.6 u8loop    11.3 math  2288.5 read  1299.6 pixelmatch   650.1 write  7284.6
+vm-proxy         loop     9.0 u8loop     8.9 math  2294.6 read  1276.1 pixelmatch   641.8 write  7426.6
+vm-proxy         loop     9.6 u8loop    11.0 math  2283.6 read  1244.8 pixelmatch   638.3 write  7285.2
+vm-proxy-localmath loop     9.2 u8loop    11.4 math    13.8 read   109.4 pixelmatch    56.6 write   104.9
+vm-proxy-localmath loop    10.1 u8loop    10.9 math    14.3 read    96.0 pixelmatch    46.4 write   107.3
+vm-proxy-localmath loop     9.9 u8loop    10.9 math    14.2 read    78.6 pixelmatch    45.7 write   103.3
+vm-dontcontextify loop     9.6 u8loop    10.8 math    13.8 read   109.9 pixelmatch    56.8 write   106.3
+vm-dontcontextify loop     9.1 u8loop    11.5 math    13.5 read    93.2 pixelmatch    55.1 write   108.5
+vm-dontcontextify loop     9.0 u8loop    11.0 math    13.4 read    81.0 pixelmatch    53.5 write   102.0
+protect          loop     9.7 u8loop    11.1 math    14.1 read   108.4 pixelmatch    53.5 write   109.5
+protect          loop     9.5 u8loop    11.3 math    13.3 read    90.6 pixelmatch    43.0 write   106.2
+protect          loop     9.1 u8loop    11.0 math    14.1 read    76.1 pixelmatch    42.4 write   102.6
+jest-soft-inband loop    52.6 u8loop    53.4 math  2375.8 read  1328.6 pixelmatch   671.1 write  7567.9
+jest-soft-inband loop    53.3 u8loop    54.2 math  2396.9 read  1298.0 pixelmatch   678.5 write  7464.4
+jest-soft-inband loop    52.7 u8loop    53.3 math  2385.4 read  1284.8 pixelmatch   666.4 write  7464.3
+Tests:       1 passed, 1 total
+jest-soft-worker loop    14.5 u8loop    10.9 math  2352.7 read  1334.8 pixelmatch   682.4 write  7517.6
+jest-soft-worker loop     9.8 u8loop    11.4 math  2341.3 read  1304.8 pixelmatch   671.6 write  7538.9
+jest-soft-worker loop     9.6 u8loop    11.0 math  2344.3 read  1279.2 pixelmatch   662.1 write  7537.9
+Tests:       1 passed, 1 total
+jest-off-inband  loop    53.0 u8loop    54.6 math  2424.2 read  1343.7 pixelmatch   670.1 write  7620.6
+jest-off-inband  loop    52.9 u8loop    53.3 math  2406.8 read  1319.1 pixelmatch   676.7 write  7594.6
+jest-off-inband  loop    52.6 u8loop    53.4 math  2413.3 read  1304.8 pixelmatch   691.7 write  7588.6
+Tests:       1 passed, 1 total
+jest-off-worker  loop    14.4 u8loop    11.4 math  2358.8 read  1343.7 pixelmatch   667.8 write  7485.9
+jest-off-worker  loop    10.4 u8loop    11.1 math  2363.8 read  1296.5 pixelmatch   677.1 write  7574.1
+jest-off-worker  loop     9.5 u8loop    11.2 math  2355.5 read  1273.6 pixelmatch   673.7 write  7542.6
+Tests:       1 passed, 1 total

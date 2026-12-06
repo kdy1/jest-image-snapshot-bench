@@ -1,0 +1,68 @@
+{
+ "variant": "stock",
+ "scenario": "match-reencoded",
+ "kind": "fullpage",
+ "cases": 6,
+ "rayonThreads": "default",
+ "flow": null,
+ "compression": "pngjs deflateLevel 9, Z_RLE, filterType 4",
+ "medianMsPerPass": {
+  "read-received": 466.57185699999997,
+  "read-baseline": 456.4350065,
+  "compare": 160.466211
+ },
+ "diffBytes": null,
+ "passes": [
+  {
+   "read-received": 464.235999,
+   "read-baseline": 466.08172699999994,
+   "compare": 159.748258
+  },
+  {
+   "read-received": 466.136525,
+   "read-baseline": 452.76231099999995,
+   "compare": 157.10254
+  },
+  {
+   "read-received": 467.0071889999999,
+   "read-baseline": 448.25048200000003,
+   "compare": 152.397342
+  },
+  {
+   "read-received": 467.42331900000005,
+   "read-baseline": 458.005003,
+   "compare": 152.76604399999997
+  },
+  {
+   "read-received": 465.88569700000005,
+   "read-baseline": 454.86501000000004,
+   "compare": 160.616778
+  },
+  {
+   "read-received": 472.13986,
+   "read-baseline": 474.59100499999994,
+   "compare": 164.820761
+  },
+  {
+   "read-received": 480.78577499999994,
+   "read-baseline": 467.208879,
+   "compare": 162.481223
+  },
+  {
+   "read-received": 477.455554,
+   "read-baseline": 468.122182,
+   "compare": 160.315644
+  },
+  {
+   "read-received": 452.606182,
+   "read-baseline": 444.19990899999993,
+   "compare": 164.838221
+  },
+  {
+   "read-received": 449.140663,
+   "read-baseline": 434.774203,
+   "compare": 163.531724
+  }
+ ],
+ "totalMsPerPass": 1083.4730745
+}

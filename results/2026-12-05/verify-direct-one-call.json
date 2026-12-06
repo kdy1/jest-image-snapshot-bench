@@ -1,0 +1,7402 @@
+{
+ "failures": [],
+ "anyformat": {
+  "flow": "one-call",
+  "compression": "fast",
+  "rayonThreads": "default"
+ },
+ "decode": {
+  "files": 256,
+  "identical": true
+ },
+ "sets": [
+  {
+   "scenario": "match",
+   "set": "default",
+   "mode": "inprocess",
+   "cases": 64,
+   "diffImages": 0
+  },
+  {
+   "scenario": "match-reencoded",
+   "set": "default",
+   "mode": "inprocess",
+   "cases": 64,
+   "diffImages": 0
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "cases": 64,
+   "diffImages": 64
+  },
+  {
+   "scenario": "match",
+   "set": "default",
+   "mode": "child",
+   "cases": 64,
+   "diffImages": 0
+  },
+  {
+   "scenario": "match-reencoded",
+   "set": "default",
+   "mode": "child",
+   "cases": 64,
+   "diffImages": 0
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "cases": 64,
+   "diffImages": 64
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 46
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 58
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 58
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 58
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 58
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 58
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 30
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 44
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "cases": 58,
+   "diffImages": 58
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "cases": 32,
+   "diffImages": 32
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "cases": 32,
+   "diffImages": 32
+  },
+  {
+   "scenario": "match-reencoded",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "cases": 64,
+   "diffImages": 0
+  }
+ ],
+ "results": [
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 459,
+   "diffPngBytes": {
+    "stock": 118417,
+    "anyformat": 62276
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 131767,
+    "anyformat": 68977
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 117877,
+    "anyformat": 61451
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109473,
+    "anyformat": 57454
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 483,
+   "diffPngBytes": {
+    "stock": 107739,
+    "anyformat": 57723
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 122068,
+    "anyformat": 63324
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 113852,
+    "anyformat": 61500
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 96,
+   "diffPngBytes": {
+    "stock": 111594,
+    "anyformat": 58247
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 415,
+   "diffPngBytes": {
+    "stock": 120296,
+    "anyformat": 62011
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 117842,
+    "anyformat": 64395
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 120631,
+    "anyformat": 63542
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 102884,
+    "anyformat": 54083
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 631,
+   "diffPngBytes": {
+    "stock": 116954,
+    "anyformat": 61258
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 125883,
+    "anyformat": 64784
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 120279,
+    "anyformat": 64823
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109927,
+    "anyformat": 57874
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 465,
+   "diffPngBytes": {
+    "stock": 115647,
+    "anyformat": 59002
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 128899,
+    "anyformat": 68586
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 108023,
+    "anyformat": 57349
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 111969,
+    "anyformat": 58693
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 444,
+   "diffPngBytes": {
+    "stock": 120407,
+    "anyformat": 63277
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 119093,
+    "anyformat": 65343
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 124134,
+    "anyformat": 64071
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 92,
+   "diffPngBytes": {
+    "stock": 106109,
+    "anyformat": 55867
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 458,
+   "diffPngBytes": {
+    "stock": 114844,
+    "anyformat": 59453
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 119612,
+    "anyformat": 65646
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 118423,
+    "anyformat": 61414
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 107192,
+    "anyformat": 55865
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 555,
+   "diffPngBytes": {
+    "stock": 115565,
+    "anyformat": 60600
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 129155,
+    "anyformat": 69685
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 116389,
+    "anyformat": 61504
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 93,
+   "diffPngBytes": {
+    "stock": 105157,
+    "anyformat": 54757
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 1123227,
+    "anyformat": 374571
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 1114558,
+    "anyformat": 380744
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 1055787,
+    "anyformat": 363488
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 1760,
+   "diffPngBytes": {
+    "stock": 1158644,
+    "anyformat": 354249
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 1064930,
+    "anyformat": 379037
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 1090755,
+    "anyformat": 381662
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081863,
+    "anyformat": 374363
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 1599,
+   "diffPngBytes": {
+    "stock": 1070243,
+    "anyformat": 355995
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 1070424,
+    "anyformat": 382634
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 1221480,
+    "anyformat": 383915
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1175546,
+    "anyformat": 386484
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 1561,
+   "diffPngBytes": {
+    "stock": 1043217,
+    "anyformat": 353587
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 1136072,
+    "anyformat": 380942
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 1191200,
+    "anyformat": 384778
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1058307,
+    "anyformat": 369623
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 1751,
+   "diffPngBytes": {
+    "stock": 1144391,
+    "anyformat": 361686
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 1149631,
+    "anyformat": 390710
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 1118838,
+    "anyformat": 388058
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 1113507,
+    "anyformat": 377467
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 1595,
+   "diffPngBytes": {
+    "stock": 1088277,
+    "anyformat": 357070
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 1085095,
+    "anyformat": 382232
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 1195426,
+    "anyformat": 388093
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081700,
+    "anyformat": 376122
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 1450,
+   "diffPngBytes": {
+    "stock": 1144221,
+    "anyformat": 360155
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "fullpage-00",
+   "diffPixelCount": 1300,
+   "diffPngBytes": {
+    "stock": 10060987,
+    "anyformat": 4267204
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "fullpage-01",
+   "diffPixelCount": 5343,
+   "diffPngBytes": {
+    "stock": 9974349,
+    "anyformat": 4174090
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "fullpage-02",
+   "diffPixelCount": 157599,
+   "diffPngBytes": {
+    "stock": 10449652,
+    "anyformat": 4586388
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 9691793,
+    "anyformat": 4180388
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "fullpage-04",
+   "diffPixelCount": 1310,
+   "diffPngBytes": {
+    "stock": 9916915,
+    "anyformat": 4234364
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "fullpage-05",
+   "diffPixelCount": 71175,
+   "diffPngBytes": {
+    "stock": 10071436,
+    "anyformat": 4384775
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 10068155,
+    "anyformat": 4235284
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "inprocess",
+   "id": "fullpage-07",
+   "diffPixelCount": 70323,
+   "diffPngBytes": {
+    "stock": 9644488,
+    "anyformat": 4196615
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-00",
+   "diffPixelCount": 459,
+   "diffPngBytes": {
+    "stock": 118417,
+    "anyformat": 62276
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 131767,
+    "anyformat": 68977
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 117877,
+    "anyformat": 61451
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-03",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109473,
+    "anyformat": 57454
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-04",
+   "diffPixelCount": 483,
+   "diffPngBytes": {
+    "stock": 107739,
+    "anyformat": 57723
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 122068,
+    "anyformat": 63324
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 113852,
+    "anyformat": 61500
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-07",
+   "diffPixelCount": 96,
+   "diffPngBytes": {
+    "stock": 111594,
+    "anyformat": 58247
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-08",
+   "diffPixelCount": 415,
+   "diffPngBytes": {
+    "stock": 120296,
+    "anyformat": 62011
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 117842,
+    "anyformat": 64395
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 120631,
+    "anyformat": 63542
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-11",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 102884,
+    "anyformat": 54083
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-12",
+   "diffPixelCount": 631,
+   "diffPngBytes": {
+    "stock": 116954,
+    "anyformat": 61258
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 125883,
+    "anyformat": 64784
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 120279,
+    "anyformat": 64823
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-15",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109927,
+    "anyformat": 57874
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-16",
+   "diffPixelCount": 465,
+   "diffPngBytes": {
+    "stock": 115647,
+    "anyformat": 59002
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 128899,
+    "anyformat": 68586
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 108023,
+    "anyformat": 57349
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-19",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 111969,
+    "anyformat": 58693
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-20",
+   "diffPixelCount": 444,
+   "diffPngBytes": {
+    "stock": 120407,
+    "anyformat": 63277
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 119093,
+    "anyformat": 65343
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 124134,
+    "anyformat": 64071
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-23",
+   "diffPixelCount": 92,
+   "diffPngBytes": {
+    "stock": 106109,
+    "anyformat": 55867
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-24",
+   "diffPixelCount": 458,
+   "diffPngBytes": {
+    "stock": 114844,
+    "anyformat": 59453
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 119612,
+    "anyformat": 65646
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 118423,
+    "anyformat": 61414
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-27",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 107192,
+    "anyformat": 55865
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-28",
+   "diffPixelCount": 555,
+   "diffPngBytes": {
+    "stock": 115565,
+    "anyformat": 60600
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 129155,
+    "anyformat": 69685
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 116389,
+    "anyformat": 61504
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "component-31",
+   "diffPixelCount": 93,
+   "diffPngBytes": {
+    "stock": 105157,
+    "anyformat": 54757
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 1123227,
+    "anyformat": 374571
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 1114558,
+    "anyformat": 380744
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 1055787,
+    "anyformat": 363488
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-03",
+   "diffPixelCount": 1760,
+   "diffPngBytes": {
+    "stock": 1158644,
+    "anyformat": 354249
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 1064930,
+    "anyformat": 379037
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 1090755,
+    "anyformat": 381662
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081863,
+    "anyformat": 374363
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-07",
+   "diffPixelCount": 1599,
+   "diffPngBytes": {
+    "stock": 1070243,
+    "anyformat": 355995
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 1070424,
+    "anyformat": 382634
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 1221480,
+    "anyformat": 383915
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1175546,
+    "anyformat": 386484
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-11",
+   "diffPixelCount": 1561,
+   "diffPngBytes": {
+    "stock": 1043217,
+    "anyformat": 353587
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 1136072,
+    "anyformat": 380942
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 1191200,
+    "anyformat": 384778
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1058307,
+    "anyformat": 369623
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-15",
+   "diffPixelCount": 1751,
+   "diffPngBytes": {
+    "stock": 1144391,
+    "anyformat": 361686
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 1149631,
+    "anyformat": 390710
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 1118838,
+    "anyformat": 388058
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 1113507,
+    "anyformat": 377467
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-19",
+   "diffPixelCount": 1595,
+   "diffPngBytes": {
+    "stock": 1088277,
+    "anyformat": 357070
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 1085095,
+    "anyformat": 382232
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 1195426,
+    "anyformat": 388093
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081700,
+    "anyformat": 376122
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "viewport-23",
+   "diffPixelCount": 1450,
+   "diffPngBytes": {
+    "stock": 1144221,
+    "anyformat": 360155
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "fullpage-00",
+   "diffPixelCount": 1300,
+   "diffPngBytes": {
+    "stock": 10060987,
+    "anyformat": 4267204
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "fullpage-01",
+   "diffPixelCount": 5343,
+   "diffPngBytes": {
+    "stock": 9974349,
+    "anyformat": 4174090
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "fullpage-02",
+   "diffPixelCount": 157599,
+   "diffPngBytes": {
+    "stock": 10449652,
+    "anyformat": 4586388
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 9691793,
+    "anyformat": 4180388
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "fullpage-04",
+   "diffPixelCount": 1310,
+   "diffPngBytes": {
+    "stock": 9916915,
+    "anyformat": 4234364
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "fullpage-05",
+   "diffPixelCount": 71175,
+   "diffPngBytes": {
+    "stock": 10071436,
+    "anyformat": 4384775
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 10068155,
+    "anyformat": 4235284
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "default",
+   "mode": "child",
+   "id": "fullpage-07",
+   "diffPixelCount": 70323,
+   "diffPngBytes": {
+    "stock": 9644488,
+    "anyformat": 4196615
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 374,
+   "diffPngBytes": {
+    "stock": 118748,
+    "anyformat": 62567
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 2261,
+   "diffPngBytes": {
+    "stock": 120439,
+    "anyformat": 63414
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 80,
+   "diffPngBytes": {
+    "stock": 109478,
+    "anyformat": 57465
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 351,
+   "diffPngBytes": {
+    "stock": 107750,
+    "anyformat": 58090
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 4098,
+   "diffPngBytes": {
+    "stock": 121696,
+    "anyformat": 62900
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 2479,
+   "diffPngBytes": {
+    "stock": 116562,
+    "anyformat": 63226
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 81,
+   "diffPngBytes": {
+    "stock": 111591,
+    "anyformat": 58262
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 365,
+   "diffPngBytes": {
+    "stock": 120655,
+    "anyformat": 62255
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 1885,
+   "diffPngBytes": {
+    "stock": 122411,
+    "anyformat": 65230
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 76,
+   "diffPngBytes": {
+    "stock": 102884,
+    "anyformat": 54098
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 485,
+   "diffPngBytes": {
+    "stock": 117469,
+    "anyformat": 61680
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 4815,
+   "diffPngBytes": {
+    "stock": 125658,
+    "anyformat": 64508
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 2547,
+   "diffPngBytes": {
+    "stock": 122061,
+    "anyformat": 66720
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 80,
+   "diffPngBytes": {
+    "stock": 109949,
+    "anyformat": 57902
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 391,
+   "diffPngBytes": {
+    "stock": 115904,
+    "anyformat": 59208
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 2219,
+   "diffPngBytes": {
+    "stock": 109415,
+    "anyformat": 58972
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 74,
+   "diffPngBytes": {
+    "stock": 111986,
+    "anyformat": 58708
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 400,
+   "diffPngBytes": {
+    "stock": 120610,
+    "anyformat": 63510
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 2927,
+   "diffPngBytes": {
+    "stock": 126760,
+    "anyformat": 66040
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 72,
+   "diffPngBytes": {
+    "stock": 106138,
+    "anyformat": 55867
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 318,
+   "diffPngBytes": {
+    "stock": 115161,
+    "anyformat": 59863
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 2345,
+   "diffPngBytes": {
+    "stock": 120868,
+    "anyformat": 63233
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 78,
+   "diffPngBytes": {
+    "stock": 107217,
+    "anyformat": 55879
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 418,
+   "diffPngBytes": {
+    "stock": 116126,
+    "anyformat": 61051
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 2023,
+   "diffPngBytes": {
+    "stock": 118797,
+    "anyformat": 63257
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 72,
+   "diffPngBytes": {
+    "stock": 105189,
+    "anyformat": 54780
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 11839,
+   "diffPngBytes": {
+    "stock": 1098766,
+    "anyformat": 385474
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 266,
+   "diffPngBytes": {
+    "stock": 1056358,
+    "anyformat": 363755
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 1544,
+   "diffPngBytes": {
+    "stock": 1159553,
+    "anyformat": 355029
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 8732,
+   "diffPngBytes": {
+    "stock": 1078482,
+    "anyformat": 386970
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 607,
+   "diffPngBytes": {
+    "stock": 1081839,
+    "anyformat": 374419
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 1444,
+   "diffPngBytes": {
+    "stock": 1071120,
+    "anyformat": 356616
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 12169,
+   "diffPngBytes": {
+    "stock": 1197778,
+    "anyformat": 388456
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 613,
+   "diffPngBytes": {
+    "stock": 1175558,
+    "anyformat": 386517
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 1407,
+   "diffPngBytes": {
+    "stock": 1044235,
+    "anyformat": 354230
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 14911,
+   "diffPngBytes": {
+    "stock": 1171509,
+    "anyformat": 390873
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 514,
+   "diffPngBytes": {
+    "stock": 1058315,
+    "anyformat": 369708
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 1586,
+   "diffPngBytes": {
+    "stock": 1145558,
+    "anyformat": 362477
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 11511,
+   "diffPngBytes": {
+    "stock": 1104398,
+    "anyformat": 395067
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 616,
+   "diffPngBytes": {
+    "stock": 1113665,
+    "anyformat": 377526
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 1367,
+   "diffPngBytes": {
+    "stock": 1089206,
+    "anyformat": 357895
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 12960,
+   "diffPngBytes": {
+    "stock": 1178059,
+    "anyformat": 394847
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 609,
+   "diffPngBytes": {
+    "stock": 1081684,
+    "anyformat": 376186
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 1268,
+   "diffPngBytes": {
+    "stock": 1144579,
+    "anyformat": 360791
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 242924,
+   "diffPngBytes": {
+    "stock": 9703829,
+    "anyformat": 4188031
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "threshold-0.1",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 244545,
+   "diffPngBytes": {
+    "stock": 10082656,
+    "anyformat": 4243961
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 641,
+   "diffPngBytes": {
+    "stock": 118231,
+    "anyformat": 62123
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3403,
+   "diffPngBytes": {
+    "stock": 131589,
+    "anyformat": 68563
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 5764,
+   "diffPngBytes": {
+    "stock": 116121,
+    "anyformat": 59645
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109473,
+    "anyformat": 57454
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 654,
+   "diffPngBytes": {
+    "stock": 107704,
+    "anyformat": 57591
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 10608,
+   "diffPngBytes": {
+    "stock": 121605,
+    "anyformat": 62747
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 6346,
+   "diffPngBytes": {
+    "stock": 112231,
+    "anyformat": 59663
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 96,
+   "diffPngBytes": {
+    "stock": 111594,
+    "anyformat": 58247
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 607,
+   "diffPngBytes": {
+    "stock": 120110,
+    "anyformat": 61859
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3752,
+   "diffPngBytes": {
+    "stock": 117518,
+    "anyformat": 63872
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 5475,
+   "diffPngBytes": {
+    "stock": 119880,
+    "anyformat": 61792
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 102884,
+    "anyformat": 54083
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 830,
+   "diffPngBytes": {
+    "stock": 116796,
+    "anyformat": 61084
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 10620,
+   "diffPngBytes": {
+    "stock": 125469,
+    "anyformat": 64169
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 5722,
+   "diffPngBytes": {
+    "stock": 118695,
+    "anyformat": 62847
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109927,
+    "anyformat": 57874
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 621,
+   "diffPngBytes": {
+    "stock": 115527,
+    "anyformat": 58855
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4772,
+   "diffPngBytes": {
+    "stock": 128535,
+    "anyformat": 67998
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 5622,
+   "diffPngBytes": {
+    "stock": 106848,
+    "anyformat": 55790
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 111969,
+    "anyformat": 58693
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 614,
+   "diffPngBytes": {
+    "stock": 120277,
+    "anyformat": 63128
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3415,
+   "diffPngBytes": {
+    "stock": 118894,
+    "anyformat": 64926
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 6358,
+   "diffPngBytes": {
+    "stock": 121942,
+    "anyformat": 62215
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 92,
+   "diffPngBytes": {
+    "stock": 106109,
+    "anyformat": 55867
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 639,
+   "diffPngBytes": {
+    "stock": 114774,
+    "anyformat": 59327
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 3050,
+   "diffPngBytes": {
+    "stock": 119502,
+    "anyformat": 65300
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 6267,
+   "diffPngBytes": {
+    "stock": 116213,
+    "anyformat": 59724
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 107192,
+    "anyformat": 55865
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 736,
+   "diffPngBytes": {
+    "stock": 115466,
+    "anyformat": 60482
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4818,
+   "diffPngBytes": {
+    "stock": 129068,
+    "anyformat": 69203
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 5484,
+   "diffPngBytes": {
+    "stock": 114667,
+    "anyformat": 59789
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 93,
+   "diffPngBytes": {
+    "stock": 105157,
+    "anyformat": 54757
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 10636,
+   "diffPngBytes": {
+    "stock": 1121990,
+    "anyformat": 373085
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 81449,
+   "diffPngBytes": {
+    "stock": 1109691,
+    "anyformat": 371701
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 1055787,
+    "anyformat": 363488
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 2961,
+   "diffPngBytes": {
+    "stock": 1158297,
+    "anyformat": 353120
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 11542,
+   "diffPngBytes": {
+    "stock": 1065202,
+    "anyformat": 377714
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 80804,
+   "diffPngBytes": {
+    "stock": 1085534,
+    "anyformat": 372573
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081863,
+    "anyformat": 374363
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 2634,
+   "diffPngBytes": {
+    "stock": 1069236,
+    "anyformat": 355086
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 11532,
+   "diffPngBytes": {
+    "stock": 1070126,
+    "anyformat": 381146
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 80418,
+   "diffPngBytes": {
+    "stock": 1215339,
+    "anyformat": 375918
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1175546,
+    "anyformat": 386484
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 2561,
+   "diffPngBytes": {
+    "stock": 1042600,
+    "anyformat": 352673
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 11402,
+   "diffPngBytes": {
+    "stock": 1135512,
+    "anyformat": 379430
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 81649,
+   "diffPngBytes": {
+    "stock": 1185717,
+    "anyformat": 376076
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1058307,
+    "anyformat": 369623
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 2947,
+   "diffPngBytes": {
+    "stock": 1143654,
+    "anyformat": 360518
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10798,
+   "diffPngBytes": {
+    "stock": 1150010,
+    "anyformat": 389331
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 82992,
+   "diffPngBytes": {
+    "stock": 1112987,
+    "anyformat": 380149
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 1113507,
+    "anyformat": 377467
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 2665,
+   "diffPngBytes": {
+    "stock": 1087827,
+    "anyformat": 356062
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10800,
+   "diffPngBytes": {
+    "stock": 1085038,
+    "anyformat": 381011
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 82814,
+   "diffPngBytes": {
+    "stock": 1189504,
+    "anyformat": 380025
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081700,
+    "anyformat": 376122
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 2436,
+   "diffPngBytes": {
+    "stock": 1144455,
+    "anyformat": 359018
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 256312,
+   "diffPngBytes": {
+    "stock": 9677341,
+    "anyformat": 4170311
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "includeAA",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 265702,
+   "diffPngBytes": {
+    "stock": 10048559,
+    "anyformat": 4220303
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 459,
+   "diffPngBytes": {
+    "stock": 92556,
+    "anyformat": 47079
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 101438,
+    "anyformat": 52063
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 99613,
+    "anyformat": 48869
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 86759,
+    "anyformat": 42950
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 483,
+   "diffPngBytes": {
+    "stock": 84979,
+    "anyformat": 43232
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 94884,
+    "anyformat": 46804
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 97536,
+    "anyformat": 48924
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 96,
+   "diffPngBytes": {
+    "stock": 88412,
+    "anyformat": 43107
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 415,
+   "diffPngBytes": {
+    "stock": 93584,
+    "anyformat": 46321
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 91548,
+    "anyformat": 49073
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 100777,
+    "anyformat": 50659
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 81156,
+    "anyformat": 40170
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 631,
+   "diffPngBytes": {
+    "stock": 91960,
+    "anyformat": 45900
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 97737,
+    "anyformat": 47826
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 100546,
+    "anyformat": 51622
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 86225,
+    "anyformat": 42835
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 465,
+   "diffPngBytes": {
+    "stock": 90609,
+    "anyformat": 43615
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 101491,
+    "anyformat": 51469
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 92376,
+    "anyformat": 46147
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 88371,
+    "anyformat": 43598
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 444,
+   "diffPngBytes": {
+    "stock": 93866,
+    "anyformat": 47289
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 93361,
+    "anyformat": 49183
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 104663,
+    "anyformat": 50770
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 92,
+   "diffPngBytes": {
+    "stock": 83354,
+    "anyformat": 41562
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 458,
+   "diffPngBytes": {
+    "stock": 89149,
+    "anyformat": 44121
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 93368,
+    "anyformat": 49418
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 100286,
+    "anyformat": 49027
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 84364,
+    "anyformat": 41415
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 555,
+   "diffPngBytes": {
+    "stock": 90353,
+    "anyformat": 45232
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 101008,
+    "anyformat": 52284
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 97982,
+    "anyformat": 48922
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 93,
+   "diffPngBytes": {
+    "stock": 82689,
+    "anyformat": 40659
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 975084,
+    "anyformat": 288965
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 1013048,
+    "anyformat": 336275
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 901908,
+    "anyformat": 275053
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 1760,
+   "diffPngBytes": {
+    "stock": 1017557,
+    "anyformat": 273508
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 915456,
+    "anyformat": 292111
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 987618,
+    "anyformat": 335739
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 921050,
+    "anyformat": 281762
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 1599,
+   "diffPngBytes": {
+    "stock": 929332,
+    "anyformat": 274112
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 915268,
+    "anyformat": 292630
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 1106325,
+    "anyformat": 339075
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1014002,
+    "anyformat": 293516
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 1561,
+   "diffPngBytes": {
+    "stock": 899196,
+    "anyformat": 269931
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 984640,
+    "anyformat": 293163
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 1084198,
+    "anyformat": 340775
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 902199,
+    "anyformat": 278922
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 1751,
+   "diffPngBytes": {
+    "stock": 1000952,
+    "anyformat": 278252
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 990454,
+    "anyformat": 300076
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 1016341,
+    "anyformat": 342978
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 957055,
+    "anyformat": 285779
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 1595,
+   "diffPngBytes": {
+    "stock": 942862,
+    "anyformat": 272508
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 930311,
+    "anyformat": 294121
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 1085010,
+    "anyformat": 344076
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 924038,
+    "anyformat": 283749
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 1450,
+   "diffPngBytes": {
+    "stock": 998937,
+    "anyformat": 276571
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 8178663,
+    "anyformat": 3409745
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "diffMask",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 8431433,
+    "anyformat": 3427237
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 459,
+   "diffPngBytes": {
+    "stock": 128588,
+    "anyformat": 70965
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 143538,
+    "anyformat": 78283
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 128573,
+    "anyformat": 68972
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 122440,
+    "anyformat": 65922
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 483,
+   "diffPngBytes": {
+    "stock": 118901,
+    "anyformat": 66012
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 133399,
+    "anyformat": 71970
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 124882,
+    "anyformat": 69102
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 96,
+   "diffPngBytes": {
+    "stock": 124203,
+    "anyformat": 66468
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 415,
+   "diffPngBytes": {
+    "stock": 130367,
+    "anyformat": 70728
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 127847,
+    "anyformat": 72836
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 133193,
+    "anyformat": 71592
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 113566,
+    "anyformat": 61904
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 631,
+   "diffPngBytes": {
+    "stock": 128055,
+    "anyformat": 69740
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 137928,
+    "anyformat": 73225
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 131271,
+    "anyformat": 72438
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 121754,
+    "anyformat": 66290
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 465,
+   "diffPngBytes": {
+    "stock": 126007,
+    "anyformat": 67644
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 140798,
+    "anyformat": 77428
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 119200,
+    "anyformat": 64835
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 125009,
+    "anyformat": 67433
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 444,
+   "diffPngBytes": {
+    "stock": 130728,
+    "anyformat": 72065
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 130400,
+    "anyformat": 74014
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 135615,
+    "anyformat": 71233
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 92,
+   "diffPngBytes": {
+    "stock": 117464,
+    "anyformat": 63924
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 458,
+   "diffPngBytes": {
+    "stock": 125432,
+    "anyformat": 68102
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 130111,
+    "anyformat": 74192
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 128743,
+    "anyformat": 68765
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 118915,
+    "anyformat": 64267
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 555,
+   "diffPngBytes": {
+    "stock": 126921,
+    "anyformat": 69241
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 141404,
+    "anyformat": 78883
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 126758,
+    "anyformat": 69044
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 93,
+   "diffPngBytes": {
+    "stock": 116705,
+    "anyformat": 62994
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 1295175,
+    "anyformat": 433220
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 1247935,
+    "anyformat": 449092
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 1208935,
+    "anyformat": 421864
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 1760,
+   "diffPngBytes": {
+    "stock": 1338690,
+    "anyformat": 410351
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 1225969,
+    "anyformat": 437001
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 1216419,
+    "anyformat": 448286
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1233976,
+    "anyformat": 432639
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 1599,
+   "diffPngBytes": {
+    "stock": 1233445,
+    "anyformat": 413075
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 1220010,
+    "anyformat": 439788
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 1366869,
+    "anyformat": 452227
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1355717,
+    "anyformat": 448600
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 1561,
+   "diffPngBytes": {
+    "stock": 1192943,
+    "anyformat": 408366
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 1303683,
+    "anyformat": 437400
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 1327863,
+    "anyformat": 451750
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1214754,
+    "anyformat": 429229
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 1751,
+   "diffPngBytes": {
+    "stock": 1325429,
+    "anyformat": 418218
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 1316002,
+    "anyformat": 451153
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 1253050,
+    "anyformat": 457567
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 1277594,
+    "anyformat": 436516
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 1595,
+   "diffPngBytes": {
+    "stock": 1253350,
+    "anyformat": 412576
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 1245792,
+    "anyformat": 442515
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 1337895,
+    "anyformat": 458463
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1238118,
+    "anyformat": 435073
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 1450,
+   "diffPngBytes": {
+    "stock": 1320159,
+    "anyformat": 415689
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 11273564,
+    "anyformat": 4814664
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "colors-alpha",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 11545245,
+    "anyformat": 4856581
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 459,
+   "diffPngBytes": {
+    "stock": 24108,
+    "anyformat": 15436
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 28202,
+    "anyformat": 17688
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 22178,
+    "anyformat": 16162
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 22858,
+    "anyformat": 14603
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 483,
+   "diffPngBytes": {
+    "stock": 21762,
+    "anyformat": 14635
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 26707,
+    "anyformat": 16882
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 21100,
+    "anyformat": 16087
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 96,
+   "diffPngBytes": {
+    "stock": 23055,
+    "anyformat": 15070
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 415,
+   "diffPngBytes": {
+    "stock": 25051,
+    "anyformat": 15808
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 25014,
+    "anyformat": 16437
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 22737,
+    "anyformat": 16403
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 21017,
+    "anyformat": 13986
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 631,
+   "diffPngBytes": {
+    "stock": 23893,
+    "anyformat": 15669
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 27679,
+    "anyformat": 17461
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 22718,
+    "anyformat": 16756
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 23073,
+    "anyformat": 14968
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 465,
+   "diffPngBytes": {
+    "stock": 23876,
+    "anyformat": 15396
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 27694,
+    "anyformat": 17803
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 19072,
+    "anyformat": 14720
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 23389,
+    "anyformat": 15151
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 444,
+   "diffPngBytes": {
+    "stock": 24950,
+    "anyformat": 16059
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 25476,
+    "anyformat": 17045
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 23626,
+    "anyformat": 16985
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 92,
+   "diffPngBytes": {
+    "stock": 22063,
+    "anyformat": 14264
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 458,
+   "diffPngBytes": {
+    "stock": 24091,
+    "anyformat": 15457
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 25636,
+    "anyformat": 17037
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 21903,
+    "anyformat": 15709
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 22224,
+    "anyformat": 14548
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 555,
+   "diffPngBytes": {
+    "stock": 24102,
+    "anyformat": 15550
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 28168,
+    "anyformat": 18367
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 21541,
+    "anyformat": 15839
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 93,
+   "diffPngBytes": {
+    "stock": 22017,
+    "anyformat": 14234
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 140977,
+    "anyformat": 84332
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 146392,
+    "anyformat": 88425
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 140754,
+    "anyformat": 84450
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 1760,
+   "diffPngBytes": {
+    "stock": 134349,
+    "anyformat": 78641
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 142477,
+    "anyformat": 86026
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 148765,
+    "anyformat": 88525
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 148127,
+    "anyformat": 87573
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 1599,
+   "diffPngBytes": {
+    "stock": 132216,
+    "anyformat": 79188
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 144352,
+    "anyformat": 88879
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 155603,
+    "anyformat": 87748
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 151724,
+    "anyformat": 88427
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 1561,
+   "diffPngBytes": {
+    "stock": 134855,
+    "anyformat": 80646
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 143660,
+    "anyformat": 86796
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 149236,
+    "anyformat": 87979
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 144654,
+    "anyformat": 86126
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 1751,
+   "diffPngBytes": {
+    "stock": 136975,
+    "anyformat": 79964
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 151006,
+    "anyformat": 90039
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 148713,
+    "anyformat": 89417
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 144630,
+    "anyformat": 86336
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 1595,
+   "diffPngBytes": {
+    "stock": 137494,
+    "anyformat": 81247
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 145556,
+    "anyformat": 87341
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 153039,
+    "anyformat": 88998
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 144746,
+    "anyformat": 87218
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 1450,
+   "diffPngBytes": {
+    "stock": 137647,
+    "anyformat": 80365
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 1222951,
+    "anyformat": 707154
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "onlyDiff",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 1329614,
+    "anyformat": 747261
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 459,
+   "diffPngBytes": {
+    "stock": 117308,
+    "anyformat": 92594
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 131134,
+    "anyformat": 98777
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 117403,
+    "anyformat": 91861
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 110587,
+    "anyformat": 87322
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 483,
+   "diffPngBytes": {
+    "stock": 107149,
+    "anyformat": 84804
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 121216,
+    "anyformat": 93873
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 114218,
+    "anyformat": 91943
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 96,
+   "diffPngBytes": {
+    "stock": 112202,
+    "anyformat": 87139
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 415,
+   "diffPngBytes": {
+    "stock": 119090,
+    "anyformat": 93791
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 116435,
+    "anyformat": 91164
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 120685,
+    "anyformat": 94724
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 102623,
+    "anyformat": 82609
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 631,
+   "diffPngBytes": {
+    "stock": 115918,
+    "anyformat": 92016
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 125025,
+    "anyformat": 96382
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 118880,
+    "anyformat": 97118
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109936,
+    "anyformat": 88870
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 465,
+   "diffPngBytes": {
+    "stock": 114649,
+    "anyformat": 88701
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 128822,
+    "anyformat": 97305
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 107394,
+    "anyformat": 86325
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 112635,
+    "anyformat": 89263
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 444,
+   "diffPngBytes": {
+    "stock": 118984,
+    "anyformat": 94629
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 118129,
+    "anyformat": 93438
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 123059,
+    "anyformat": 97176
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 92,
+   "diffPngBytes": {
+    "stock": 106078,
+    "anyformat": 85329
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 458,
+   "diffPngBytes": {
+    "stock": 114052,
+    "anyformat": 88554
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 118375,
+    "anyformat": 93567
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 117335,
+    "anyformat": 91981
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 107273,
+    "anyformat": 84373
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 555,
+   "diffPngBytes": {
+    "stock": 114815,
+    "anyformat": 91904
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 128523,
+    "anyformat": 98215
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 115693,
+    "anyformat": 92303
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 93,
+   "diffPngBytes": {
+    "stock": 105260,
+    "anyformat": 82996
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 1114290,
+    "anyformat": 534681
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 1093257,
+    "anyformat": 548240
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 1044320,
+    "anyformat": 537288
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 1760,
+   "diffPngBytes": {
+    "stock": 1154110,
+    "anyformat": 514592
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 1056538,
+    "anyformat": 539489
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 1070687,
+    "anyformat": 550791
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1071380,
+    "anyformat": 550132
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 1599,
+   "diffPngBytes": {
+    "stock": 1063250,
+    "anyformat": 518344
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 1059086,
+    "anyformat": 547116
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 1196914,
+    "anyformat": 548614
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1168182,
+    "anyformat": 565039
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 1561,
+   "diffPngBytes": {
+    "stock": 1033048,
+    "anyformat": 518189
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 1127230,
+    "anyformat": 542651
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 1170360,
+    "anyformat": 552286
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1050195,
+    "anyformat": 544658
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 1751,
+   "diffPngBytes": {
+    "stock": 1139332,
+    "anyformat": 522834
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 1140797,
+    "anyformat": 556992
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 1100073,
+    "anyformat": 562436
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 1106492,
+    "anyformat": 554012
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 1595,
+   "diffPngBytes": {
+    "stock": 1080185,
+    "anyformat": 521351
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 1075522,
+    "anyformat": 550353
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 1173851,
+    "anyformat": 557622
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1071795,
+    "anyformat": 553952
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 1450,
+   "diffPngBytes": {
+    "stock": 1138497,
+    "anyformat": 520885
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 9350495,
+    "anyformat": 5728572
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "vertical",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 9696472,
+    "anyformat": 5783624
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 131767,
+    "anyformat": 68977
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 117877,
+    "anyformat": 61451
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 122068,
+    "anyformat": 63324
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 113852,
+    "anyformat": 61500
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 117842,
+    "anyformat": 64395
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 120631,
+    "anyformat": 63542
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 125883,
+    "anyformat": 64784
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 120279,
+    "anyformat": 64823
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 128899,
+    "anyformat": 68586
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 108023,
+    "anyformat": 57349
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 119093,
+    "anyformat": 65343
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 124134,
+    "anyformat": 64071
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 119612,
+    "anyformat": 65646
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 118423,
+    "anyformat": 61414
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 129155,
+    "anyformat": 69685
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 116389,
+    "anyformat": 61504
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 1123227,
+    "anyformat": 374571
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 1114558,
+    "anyformat": 380744
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 1064930,
+    "anyformat": 379037
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 1090755,
+    "anyformat": 381662
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 1070424,
+    "anyformat": 382634
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 1221480,
+    "anyformat": 383915
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 1136072,
+    "anyformat": 380942
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 1191200,
+    "anyformat": 384778
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 1149631,
+    "anyformat": 390710
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 1118838,
+    "anyformat": 388058
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 1085095,
+    "anyformat": 382232
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 1195426,
+    "anyformat": 388093
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 9691793,
+    "anyformat": 4180388
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "percent-0.01",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 10068155,
+    "anyformat": 4235284
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 131767,
+    "anyformat": 68977
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 117877,
+    "anyformat": 61451
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 122068,
+    "anyformat": 63324
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 113852,
+    "anyformat": 61500
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 117842,
+    "anyformat": 64395
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 120631,
+    "anyformat": 63542
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 631,
+   "diffPngBytes": {
+    "stock": 116954,
+    "anyformat": 61258
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 125883,
+    "anyformat": 64784
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 120279,
+    "anyformat": 64823
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 128899,
+    "anyformat": 68586
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 108023,
+    "anyformat": 57349
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 119093,
+    "anyformat": 65343
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 124134,
+    "anyformat": 64071
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 119612,
+    "anyformat": 65646
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 118423,
+    "anyformat": 61414
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 555,
+   "diffPngBytes": {
+    "stock": 115565,
+    "anyformat": 60600
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 129155,
+    "anyformat": 69685
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 116389,
+    "anyformat": 61504
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 1123227,
+    "anyformat": 374571
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 1114558,
+    "anyformat": 380744
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 1055787,
+    "anyformat": 363488
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 1760,
+   "diffPngBytes": {
+    "stock": 1158644,
+    "anyformat": 354249
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 1064930,
+    "anyformat": 379037
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 1090755,
+    "anyformat": 381662
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081863,
+    "anyformat": 374363
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 1599,
+   "diffPngBytes": {
+    "stock": 1070243,
+    "anyformat": 355995
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 1070424,
+    "anyformat": 382634
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 1221480,
+    "anyformat": 383915
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1175546,
+    "anyformat": 386484
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 1561,
+   "diffPngBytes": {
+    "stock": 1043217,
+    "anyformat": 353587
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 1136072,
+    "anyformat": 380942
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 1191200,
+    "anyformat": 384778
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1058307,
+    "anyformat": 369623
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 1751,
+   "diffPngBytes": {
+    "stock": 1144391,
+    "anyformat": 361686
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 1149631,
+    "anyformat": 390710
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 1118838,
+    "anyformat": 388058
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 1113507,
+    "anyformat": 377467
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 1595,
+   "diffPngBytes": {
+    "stock": 1088277,
+    "anyformat": 357070
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 1085095,
+    "anyformat": 382232
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 1195426,
+    "anyformat": 388093
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081700,
+    "anyformat": 376122
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 1450,
+   "diffPngBytes": {
+    "stock": 1144221,
+    "anyformat": 360155
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 9691793,
+    "anyformat": 4180388
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "pixel-500",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 10068155,
+    "anyformat": 4235284
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 459,
+   "diffPngBytes": {
+    "stock": 118417,
+    "anyformat": 62276
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 3110,
+   "diffPngBytes": {
+    "stock": 131767,
+    "anyformat": 68977
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 3338,
+   "diffPngBytes": {
+    "stock": 117877,
+    "anyformat": 61451
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109473,
+    "anyformat": 57454
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 483,
+   "diffPngBytes": {
+    "stock": 107739,
+    "anyformat": 57723
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 8070,
+   "diffPngBytes": {
+    "stock": 122068,
+    "anyformat": 63324
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 3708,
+   "diffPngBytes": {
+    "stock": 113852,
+    "anyformat": 61500
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 96,
+   "diffPngBytes": {
+    "stock": 111594,
+    "anyformat": 58247
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 415,
+   "diffPngBytes": {
+    "stock": 120296,
+    "anyformat": 62011
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 3441,
+   "diffPngBytes": {
+    "stock": 117842,
+    "anyformat": 64395
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 3011,
+   "diffPngBytes": {
+    "stock": 120631,
+    "anyformat": 63542
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 102884,
+    "anyformat": 54083
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 631,
+   "diffPngBytes": {
+    "stock": 116954,
+    "anyformat": 61258
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 8458,
+   "diffPngBytes": {
+    "stock": 125883,
+    "anyformat": 64784
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 3255,
+   "diffPngBytes": {
+    "stock": 120279,
+    "anyformat": 64823
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 109927,
+    "anyformat": 57874
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 465,
+   "diffPngBytes": {
+    "stock": 115647,
+    "anyformat": 59002
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 4479,
+   "diffPngBytes": {
+    "stock": 128899,
+    "anyformat": 68586
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 3154,
+   "diffPngBytes": {
+    "stock": 108023,
+    "anyformat": 57349
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 111969,
+    "anyformat": 58693
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 444,
+   "diffPngBytes": {
+    "stock": 120407,
+    "anyformat": 63277
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 3141,
+   "diffPngBytes": {
+    "stock": 119093,
+    "anyformat": 65343
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 3978,
+   "diffPngBytes": {
+    "stock": 124134,
+    "anyformat": 64071
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 92,
+   "diffPngBytes": {
+    "stock": 106109,
+    "anyformat": 55867
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 458,
+   "diffPngBytes": {
+    "stock": 114844,
+    "anyformat": 59453
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 2775,
+   "diffPngBytes": {
+    "stock": 119612,
+    "anyformat": 65646
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 3509,
+   "diffPngBytes": {
+    "stock": 118423,
+    "anyformat": 61414
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 94,
+   "diffPngBytes": {
+    "stock": 107192,
+    "anyformat": 55865
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 555,
+   "diffPngBytes": {
+    "stock": 115565,
+    "anyformat": 60600
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 4518,
+   "diffPngBytes": {
+    "stock": 129155,
+    "anyformat": 69685
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 3101,
+   "diffPngBytes": {
+    "stock": 116389,
+    "anyformat": 61504
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 93,
+   "diffPngBytes": {
+    "stock": 105157,
+    "anyformat": 54757
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-00",
+   "diffPixelCount": 9946,
+   "diffPngBytes": {
+    "stock": 1123227,
+    "anyformat": 374571
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-01",
+   "diffPixelCount": 71250,
+   "diffPngBytes": {
+    "stock": 1114558,
+    "anyformat": 380744
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-02",
+   "diffPixelCount": 647,
+   "diffPngBytes": {
+    "stock": 1055787,
+    "anyformat": 363488
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-03",
+   "diffPixelCount": 1760,
+   "diffPngBytes": {
+    "stock": 1158644,
+    "anyformat": 354249
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-04",
+   "diffPixelCount": 10764,
+   "diffPngBytes": {
+    "stock": 1064930,
+    "anyformat": 379037
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-05",
+   "diffPixelCount": 69531,
+   "diffPngBytes": {
+    "stock": 1090755,
+    "anyformat": 381662
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-06",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081863,
+    "anyformat": 374363
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-07",
+   "diffPixelCount": 1599,
+   "diffPngBytes": {
+    "stock": 1070243,
+    "anyformat": 355995
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-08",
+   "diffPixelCount": 10796,
+   "diffPngBytes": {
+    "stock": 1070424,
+    "anyformat": 382634
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-09",
+   "diffPixelCount": 71564,
+   "diffPngBytes": {
+    "stock": 1221480,
+    "anyformat": 383915
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-10",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1175546,
+    "anyformat": 386484
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-11",
+   "diffPixelCount": 1561,
+   "diffPngBytes": {
+    "stock": 1043217,
+    "anyformat": 353587
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-12",
+   "diffPixelCount": 10630,
+   "diffPngBytes": {
+    "stock": 1136072,
+    "anyformat": 380942
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-13",
+   "diffPixelCount": 72325,
+   "diffPngBytes": {
+    "stock": 1191200,
+    "anyformat": 384778
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-14",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1058307,
+    "anyformat": 369623
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-15",
+   "diffPixelCount": 1751,
+   "diffPngBytes": {
+    "stock": 1144391,
+    "anyformat": 361686
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-16",
+   "diffPixelCount": 10097,
+   "diffPngBytes": {
+    "stock": 1149631,
+    "anyformat": 390710
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-17",
+   "diffPixelCount": 71446,
+   "diffPngBytes": {
+    "stock": 1118838,
+    "anyformat": 388058
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-18",
+   "diffPixelCount": 649,
+   "diffPngBytes": {
+    "stock": 1113507,
+    "anyformat": 377467
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-19",
+   "diffPixelCount": 1595,
+   "diffPngBytes": {
+    "stock": 1088277,
+    "anyformat": 357070
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-20",
+   "diffPixelCount": 10158,
+   "diffPngBytes": {
+    "stock": 1085095,
+    "anyformat": 382232
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-21",
+   "diffPixelCount": 72983,
+   "diffPngBytes": {
+    "stock": 1195426,
+    "anyformat": 388093
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-22",
+   "diffPixelCount": 648,
+   "diffPngBytes": {
+    "stock": 1081700,
+    "anyformat": 376122
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "viewport-23",
+   "diffPixelCount": 1450,
+   "diffPngBytes": {
+    "stock": 1144221,
+    "anyformat": 360155
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "fullpage-03",
+   "diffPixelCount": 246578,
+   "diffPngBytes": {
+    "stock": 9691793,
+    "anyformat": 4180388
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "storeReceived",
+   "mode": "inprocess",
+   "id": "fullpage-06",
+   "diffPixelCount": 249161,
+   "diffPngBytes": {
+    "stock": 10068155,
+    "anyformat": 4235284
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 987.8992065082448,
+   "diffPngBytes": {
+    "stock": 92097,
+    "anyformat": 92097
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 1.137957881871543,
+   "diffPngBytes": {
+    "stock": 100741,
+    "anyformat": 100741
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 13593.656454276701,
+   "diffPngBytes": {
+    "stock": 95190,
+    "anyformat": 95190
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 128.6198542529382,
+   "diffPngBytes": {
+    "stock": 86743,
+    "anyformat": 86743
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 850.1091578590181,
+   "diffPngBytes": {
+    "stock": 84789,
+    "anyformat": 84789
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 11941.792075235498,
+   "diffPngBytes": {
+    "stock": 94220,
+    "anyformat": 94220
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 15120.199178331388,
+   "diffPngBytes": {
+    "stock": 92696,
+    "anyformat": 92696
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 145.0294685372544,
+   "diffPngBytes": {
+    "stock": 88412,
+    "anyformat": 88412
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 867.7487150536267,
+   "diffPngBytes": {
+    "stock": 93190,
+    "anyformat": 93190
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 1.2664493783542952,
+   "diffPngBytes": {
+    "stock": 90377,
+    "anyformat": 90377
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 13802.282902475365,
+   "diffPngBytes": {
+    "stock": 97935,
+    "anyformat": 97935
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 104.55549994124792,
+   "diffPngBytes": {
+    "stock": 81139,
+    "anyformat": 81139
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 1316.8388016075073,
+   "diffPngBytes": {
+    "stock": 91546,
+    "anyformat": 91546
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 12678.65981174805,
+   "diffPngBytes": {
+    "stock": 97077,
+    "anyformat": 97077
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 15294.68983468008,
+   "diffPngBytes": {
+    "stock": 96790,
+    "anyformat": 96790
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 126.52967719549046,
+   "diffPngBytes": {
+    "stock": 86188,
+    "anyformat": 86188
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 914.2529064905691,
+   "diffPngBytes": {
+    "stock": 90280,
+    "anyformat": 90280
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 1.354834656477344,
+   "diffPngBytes": {
+    "stock": 100368,
+    "anyformat": 100368
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 13709.063298914885,
+   "diffPngBytes": {
+    "stock": 87962,
+    "anyformat": 87962
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 108.39526213315852,
+   "diffPngBytes": {
+    "stock": 88376,
+    "anyformat": 88376
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 1015.3108793588839,
+   "diffPngBytes": {
+    "stock": 93230,
+    "anyformat": 93230
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 1.2306147824237001,
+   "diffPngBytes": {
+    "stock": 92379,
+    "anyformat": 92379
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 15498.168267106594,
+   "diffPngBytes": {
+    "stock": 99328,
+    "anyformat": 99328
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 106.32927982800578,
+   "diffPngBytes": {
+    "stock": 83300,
+    "anyformat": 83300
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 564.4930135986037,
+   "diffPngBytes": {
+    "stock": 88832,
+    "anyformat": 88832
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 1.0512892641489913,
+   "diffPngBytes": {
+    "stock": 92690,
+    "anyformat": 92690
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 15113.239270153832,
+   "diffPngBytes": {
+    "stock": 95509,
+    "anyformat": 95509
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 127.79252447609136,
+   "diffPngBytes": {
+    "stock": 84328,
+    "anyformat": 84328
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 1072.7271179330255,
+   "diffPngBytes": {
+    "stock": 89998,
+    "anyformat": 89998
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 1.508181828384636,
+   "diffPngBytes": {
+    "stock": 99711,
+    "anyformat": 99711
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 13607.458146317245,
+   "diffPngBytes": {
+    "stock": 94061,
+    "anyformat": 94061
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "ssim",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 88.40265451055096,
+   "diffPngBytes": {
+    "stock": 82664,
+    "anyformat": 82664
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-00",
+   "diffPixelCount": 1274,
+   "diffPngBytes": {
+    "stock": 120383,
+    "anyformat": 120383
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-01",
+   "diffPixelCount": 1869,
+   "diffPngBytes": {
+    "stock": 137636,
+    "anyformat": 137636
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-02",
+   "diffPixelCount": 19460,
+   "diffPngBytes": {
+    "stock": 140069,
+    "anyformat": 140069
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-03",
+   "diffPixelCount": 226,
+   "diffPngBytes": {
+    "stock": 107352,
+    "anyformat": 107352
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-04",
+   "diffPixelCount": 1246,
+   "diffPngBytes": {
+    "stock": 104585,
+    "anyformat": 104585
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-05",
+   "diffPixelCount": 10787,
+   "diffPngBytes": {
+    "stock": 133749,
+    "anyformat": 133749
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-06",
+   "diffPixelCount": 21125,
+   "diffPngBytes": {
+    "stock": 130047,
+    "anyformat": 130047
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-07",
+   "diffPixelCount": 238,
+   "diffPngBytes": {
+    "stock": 110963,
+    "anyformat": 110963
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-08",
+   "diffPixelCount": 1200,
+   "diffPngBytes": {
+    "stock": 122472,
+    "anyformat": 122472
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-09",
+   "diffPixelCount": 1993,
+   "diffPngBytes": {
+    "stock": 119231,
+    "anyformat": 119231
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-10",
+   "diffPixelCount": 19549,
+   "diffPngBytes": {
+    "stock": 138627,
+    "anyformat": 138627
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-11",
+   "diffPixelCount": 212,
+   "diffPngBytes": {
+    "stock": 96716,
+    "anyformat": 96716
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-12",
+   "diffPixelCount": 1517,
+   "diffPngBytes": {
+    "stock": 124206,
+    "anyformat": 124206
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-13",
+   "diffPixelCount": 11263,
+   "diffPngBytes": {
+    "stock": 138426,
+    "anyformat": 138426
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-14",
+   "diffPixelCount": 20433,
+   "diffPngBytes": {
+    "stock": 131131,
+    "anyformat": 131131
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-15",
+   "diffPixelCount": 228,
+   "diffPngBytes": {
+    "stock": 107794,
+    "anyformat": 107794
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-16",
+   "diffPixelCount": 1341,
+   "diffPngBytes": {
+    "stock": 115638,
+    "anyformat": 115638
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-17",
+   "diffPixelCount": 3008,
+   "diffPngBytes": {
+    "stock": 141063,
+    "anyformat": 141063
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-18",
+   "diffPixelCount": 19859,
+   "diffPngBytes": {
+    "stock": 123331,
+    "anyformat": 123331
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-19",
+   "diffPixelCount": 200,
+   "diffPngBytes": {
+    "stock": 107024,
+    "anyformat": 107024
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-20",
+   "diffPixelCount": 1391,
+   "diffPngBytes": {
+    "stock": 119387,
+    "anyformat": 119387
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-21",
+   "diffPixelCount": 1802,
+   "diffPngBytes": {
+    "stock": 130744,
+    "anyformat": 130744
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-22",
+   "diffPixelCount": 20298,
+   "diffPngBytes": {
+    "stock": 144758,
+    "anyformat": 144758
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-23",
+   "diffPixelCount": 197,
+   "diffPngBytes": {
+    "stock": 103108,
+    "anyformat": 103108
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-24",
+   "diffPixelCount": 1120,
+   "diffPngBytes": {
+    "stock": 116307,
+    "anyformat": 116307
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-25",
+   "diffPixelCount": 1596,
+   "diffPngBytes": {
+    "stock": 129414,
+    "anyformat": 129414
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-26",
+   "diffPixelCount": 20717,
+   "diffPngBytes": {
+    "stock": 134850,
+    "anyformat": 134850
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-27",
+   "diffPixelCount": 231,
+   "diffPngBytes": {
+    "stock": 107415,
+    "anyformat": 107415
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-28",
+   "diffPixelCount": 1298,
+   "diffPngBytes": {
+    "stock": 119878,
+    "anyformat": 119878
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-29",
+   "diffPixelCount": 2976,
+   "diffPngBytes": {
+    "stock": 138049,
+    "anyformat": 138049
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-30",
+   "diffPixelCount": 19064,
+   "diffPngBytes": {
+    "stock": 131590,
+    "anyformat": 131590
+   }
+  },
+  {
+   "scenario": "mismatch",
+   "set": "blur",
+   "mode": "inprocess",
+   "id": "component-31",
+   "diffPixelCount": 193,
+   "diffPngBytes": {
+    "stock": 101826,
+    "anyformat": 101826
+   }
+  }
+ ]
+}

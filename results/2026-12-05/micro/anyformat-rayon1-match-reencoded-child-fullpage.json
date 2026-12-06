@@ -1,0 +1,36 @@
+{
+ "variant": "anyformat",
+ "scenario": "match-reencoded",
+ "mode": "child",
+ "kind": "fullpage",
+ "cases": 8,
+ "warmup": 2,
+ "anyformat": {
+  "flow": "two-call",
+  "compression": "fast",
+  "rayonThreads": "1"
+ },
+ "pass": {
+  "n": 10,
+  "mean": 791.3494761,
+  "median": 792.6264785,
+  "p95": 806.8965099,
+  "min": 759.812835,
+  "max": 807.069714,
+  "stddev": 15.411682242785487,
+  "cv": 0.019475191060640783
+ },
+ "diffBytes": null,
+ "passSamples": [
+  785.658777,
+  759.812835,
+  786.974534,
+  777.218125,
+  784.395957,
+  807.069714,
+  801.684558,
+  798.278423,
+  806.684816,
+  805.717022
+ ]
+}

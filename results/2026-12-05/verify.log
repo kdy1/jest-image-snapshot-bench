@@ -1,0 +1,53 @@
+== 2026-12-05T14:07:50Z load: 1.79 2.03 1.64 max-cpu: 100
+static: the legacy modules are required only in legacy() (lines 32 33 34 35 , legacy() is lines 28-40)
+decode: 256 files compared
+results: match default inprocess: 64 cases, 0 diff images compared
+results: match-reencoded default inprocess: 64 cases, 0 diff images compared
+results: mismatch default inprocess: 64 cases, 64 diff images compared
+results: match default child: 64 cases, 0 diff images compared
+results: match-reencoded default child: 64 cases, 0 diff images compared
+results: mismatch default child: 64 cases, 64 diff images compared
+results: mismatch threshold-0.1 inprocess: 58 cases, 46 diff images compared
+results: mismatch includeAA inprocess: 58 cases, 58 diff images compared
+results: mismatch diffMask inprocess: 58 cases, 58 diff images compared
+results: mismatch colors-alpha inprocess: 58 cases, 58 diff images compared
+results: mismatch onlyDiff inprocess: 58 cases, 58 diff images compared
+results: mismatch vertical inprocess: 58 cases, 58 diff images compared
+results: mismatch percent-0.01 inprocess: 58 cases, 30 diff images compared
+results: mismatch pixel-500 inprocess: 58 cases, 44 diff images compared
+results: mismatch storeReceived inprocess: 58 cases, 58 diff images compared
+results: mismatch ssim inprocess: 32 cases, 32 diff images compared
+results: mismatch blur inprocess: 32 cases, 32 diff images compared
+results: match-reencoded threshold-0.1 inprocess: 64 cases, 0 diff images compared
+verify-direct (flow one-call): all checks passed
+decode: 256 files compared
+results: match default inprocess: 64 cases, 0 diff images compared
+results: match-reencoded default inprocess: 64 cases, 0 diff images compared
+results: mismatch default inprocess: 64 cases, 64 diff images compared
+results: match default child: 64 cases, 0 diff images compared
+results: match-reencoded default child: 64 cases, 0 diff images compared
+results: mismatch default child: 64 cases, 64 diff images compared
+results: mismatch threshold-0.1 inprocess: 58 cases, 46 diff images compared
+results: mismatch includeAA inprocess: 58 cases, 58 diff images compared
+results: mismatch diffMask inprocess: 58 cases, 58 diff images compared
+results: mismatch colors-alpha inprocess: 58 cases, 58 diff images compared
+results: mismatch onlyDiff inprocess: 58 cases, 58 diff images compared
+results: mismatch vertical inprocess: 58 cases, 58 diff images compared
+results: mismatch percent-0.01 inprocess: 58 cases, 30 diff images compared
+results: mismatch pixel-500 inprocess: 58 cases, 44 diff images compared
+results: mismatch storeReceived inprocess: 58 cases, 58 diff images compared
+results: mismatch ssim inprocess: 32 cases, 32 diff images compared
+results: mismatch blur inprocess: 32 cases, 32 diff images compared
+results: match-reencoded threshold-0.1 inprocess: 64 cases, 0 diff images compared
+verify-direct (flow two-call): all checks passed
+match-child: 64 assertions, 0 failing, identical
+match-inprocess: 64 assertions, 0 failing, identical
+match-reencoded-child: 64 assertions, 0 failing, identical
+match-reencoded-inprocess: 64 assertions, 0 failing, identical
+mismatch-child: 64 assertions, 64 failing, identical
+mismatch-inprocess: 64 assertions, 64 failing, identical
+control: the guarded stock variant fails as expected (child): 16 guard errors
+control: the guarded stock variant fails as expected (inprocess): 16 guard errors
+guarded direct calls of the anyformat variant: done
+verify-jest: all checks passed
+verify: all checks passed

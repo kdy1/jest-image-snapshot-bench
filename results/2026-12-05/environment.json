@@ -1,0 +1,33 @@
+{
+ "cpu": "13th Gen Intel(R) Core(TM) i7-13700F",
+ "cores": 16,
+ "threads": 24,
+ "memoryGiB": 63,
+ "os": "Ubuntu 24.04.5 LTS",
+ "kernel": "7.0.0-44-generic",
+ "arch": "x64",
+ "governor": "powersave",
+ "scalingDriver": "intel_pstate",
+ "energyPerformancePreference": "performance",
+ "turbo": "on",
+ "node": "v24.22.1",
+ "pnpm": "12.18.0",
+ "jest": "30.5.2",
+ "jestImageSnapshot": "6.5.2",
+ "pngjs": "3.4.0",
+ "pixelmatch": "5.3.0",
+ "anyformatImage": "0.2.0",
+ "anyformatNative": {
+  "package": "@swc/anyformat-image-linux-x64-gnu",
+  "version": "0.2.0",
+  "file": "anyformat-image.linux-x64-gnu.node",
+  "sha256": "7270805f42ab6186ced7782c82dc0c1378b62bddffb78ba95d2c89b42609f4f1"
+ },
+ "anyformatDefaults": {
+  "flow": "two-call",
+  "compression": "fast",
+  "rayonThreads": "default"
+ },
+ "playwright": "1.65.2",
+ "chromium": "159.0.8154.6"
+}

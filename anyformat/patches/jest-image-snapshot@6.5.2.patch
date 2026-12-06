@@ -1,0 +1,356 @@
+diff --git a/src/diff-snapshot.js b/src/diff-snapshot.js
+index c4dff35..1e93d58 100644
+--- a/src/diff-snapshot.js
++++ b/src/diff-snapshot.js
+@@ -15,16 +15,119 @@
+ const childProcess = require('child_process');
+ const fs = require('fs');
+ const path = require('path');
+-const pixelmatch = require('pixelmatch');
+-const ssim = require('ssim.js');
+-const { PNG } = require('pngjs');
+-const glur = require('glur');
++const anyformat = require('@swc/anyformat-image');
+ const ImageComposer = require('./image-composer');
+ 
++/*
++ * anyformat patch: the pixelmatch path uses @swc/anyformat-image to decode,
++ * compare, and encode. It does not load pngjs or pixelmatch. The SSIM path
++ * (comparisonMethod: 'ssim') and the blur option keep the original code, which
++ * loads pngjs, pixelmatch, ssim.js, and glur when it runs for the first time.
++ */
++let legacyModules = null;
++const legacy = () => {
++  if (!legacyModules) {
++    /* eslint-disable global-require */
++    legacyModules = {
++      pixelmatch: require('pixelmatch'),
++      ssim: require('ssim.js'),
++      PNG: require('pngjs').PNG,
++      glur: require('glur'),
++    };
++    /* eslint-enable global-require */
++  }
++  return legacyModules;
++};
++
++// pngjs reads only PNG files and ignores the EXIF orientation.
++const DECODE_OPTIONS = { formats: ['png'], orientation: 'ignore' };
++const INFO_OPTIONS = { formats: ['png'] };
++// The original code writes the diff with the Paeth filter (filterType: 4).
++const ENCODE_OPTIONS = {
++  format: 'png',
++  filter: 'paeth',
++  compression: process.env.JIS_ANYFORMAT_PNG_COMPRESSION || 'fast',
++};
++// 'two-call' (default): the first compareImagesSync call returns only the
++// count, and a failure decodes and compares again to get the pixels for the
++// composite. 'one-call': one call also returns the diff image and the decoded
++// pixels, so a failure does not decode or compare again, but every pass that
++// is not byte-identical pays for these outputs.
++const FLOW = process.env.JIS_ANYFORMAT_FLOW || 'two-call';
++// The options of pixelmatch 5. 'pixelmatch6' gives the results of 5.3.0.
++const PIXELMATCH_OPTION_NAMES = [
++  'threshold', 'includeAA', 'alpha', 'aaColor', 'diffColor', 'diffColorAlt', 'diffMask',
++];
++
++const toCompareOptions = (diffConfig) => {
++  const compareOptions = { algorithm: 'pixelmatch6', decode: DECODE_OPTIONS };
++  PIXELMATCH_OPTION_NAMES.forEach((name) => {
++    if (diffConfig[name] !== undefined) compareOptions[name] = diffConfig[name];
++  });
++  return compareOptions;
++};
++
++/**
++ * The raw-image form of createImageResizer and fillSizeDifference: copies
++ * `image` to the top left of a transparent black image of `width` x `height`,
++ * then fills the new area with black at alpha 64. Like fillSizeDifference, it
++ * leaves the first new row and column transparent (`>`, not `>=`).
++ */
++/* eslint-disable no-plusplus, no-bitwise */
++const alignRawImage = (image, width, height) => {
++  const data = Buffer.alloc(width * height * 4);
++  const sourceStride = image.width * 4;
++  const targetStride = width * 4;
++  for (let y = 0; y < image.height; y++) {
++    image.data.copy(data, y * targetStride, y * sourceStride, (y + 1) * sourceStride);
++  }
++  for (let y = 0; y < height; y++) {
++    const firstX = y > image.height ? 0 : image.width + 1;
++    for (let x = firstX; x < width; x++) {
++      data[(((width * y) + x) << 2) + 3] = 64;
++    }
++  }
++  return { width, height, data };
++};
++/* eslint-enable no-plusplus, no-bitwise */
++
++const alignRawImagesToSameSize = (firstImage, secondImage) => {
++  const width = Math.max(firstImage.width, secondImage.width);
++  const height = Math.max(firstImage.height, secondImage.height);
++  return [alignRawImage(firstImage, width, height), alignRawImage(secondImage, width, height)];
++};
++
++/** The raw-image form of the PNG.bitblt calls that make the composite image. */
++/* eslint-disable no-plusplus */
++const composeRawImage = (composerParams) => {
++  const {
++    compositeWidth, compositeHeight, images, offsetX, offsetY,
++  } = composerParams;
++  const data = Buffer.alloc(compositeWidth * compositeHeight * 4);
++  images.forEach((image, index) => {
++    const source = image.imageData;
++    const sourceStride = source.width * 4;
++    const rowBytes = image.imageWidth * 4;
++    const x0 = offsetX * index;
++    const y0 = offsetY * index;
++    for (let y = 0; y < image.imageHeight; y++) {
++      source.data.copy(
++        data,
++        (((y0 + y) * compositeWidth) + x0) * 4,
++        y * sourceStride,
++        (y * sourceStride) + rowBytes
++      );
++    }
++  });
++  return { width: compositeWidth, height: compositeHeight, data };
++};
++/* eslint-enable no-plusplus */
++
+ /**
+  * Helper function to create reusable image resizer
+  */
+ const createImageResizer = (width, height) => (source) => {
++  const { PNG } = legacy();
+   const resized = new PNG({ width, height, fill: true });
+   PNG.bitblt(source, resized, 0, 0, source.width, source.height, 0, 0);
+   return resized;
+@@ -97,7 +200,7 @@ const ssimMatch = (
+   const newImage = { data: newImageData, width: imageWidth, height: imageHeight };
+   const baselineImage = { data: baselineImageData, width: imageWidth, height: imageHeight };
+   // eslint-disable-next-line camelcase
+-  const { ssim_map, mssim } = ssim.ssim(newImage, baselineImage, diffConfig);
++  const { ssim_map, mssim } = legacy().ssim.ssim(newImage, baselineImage, diffConfig);
+   // Converts the SSIM value to different pixels based on image width and height
+   // conforms to how pixelmatch works.
+   const diffPixels = (1 - mssim) * imageWidth * imageHeight;
+@@ -231,7 +334,14 @@ function writeFileWithHooks({
+   fs.writeFileSync(pathToFile, finalContent);
+ }
+ 
+-function diffImageToSnapshot(options) {
++/**
++ * The original diffImageToSnapshot of jest-image-snapshot 6.5.2. The anyformat
++ * patch uses it only for comparisonMethod: 'ssim' and for blur.
++ */
++function legacyDiffImageToSnapshot(options) {
++  const {
++    pixelmatch, PNG, glur,
++  } = legacy();
+   const {
+     receivedImageBuffer,
+     snapshotIdentifier,
+@@ -408,6 +518,202 @@ function diffImageToSnapshot(options) {
+ }
+ 
+ 
++/**
++ * diffImageToSnapshot with @swc/anyformat-image. The results (pass, diffRatio,
++ * diffPixelCount, and the pixels of the diff image) are the same as the results
++ * of the original code with pixelmatch 5.3.0 and pngjs.
++ */
++function diffImageToSnapshot(options) {
++  const {
++    receivedImageBuffer,
++    snapshotIdentifier,
++    snapshotsDir,
++    storeReceivedOnFailure,
++    receivedPostfix = '-received',
++    receivedDir = path.join(options.snapshotsDir, '__received_output__'),
++    diffDir = path.join(options.snapshotsDir, '__diff_output__'),
++    diffDirection,
++    onlyDiff = false,
++    updateSnapshot = false,
++    updatePassedSnapshot = false,
++    customDiffConfig = {},
++    failureThreshold,
++    failureThresholdType,
++    blur,
++    allowSizeMismatch = false,
++    comparisonMethod = 'pixelmatch',
++    testPath,
++    currentTestName,
++    runtimeHooksPath,
++  } = options;
++
++  if (comparisonMethod === 'ssim' || (typeof blur === 'number' && blur > 0)) {
++    return legacyDiffImageToSnapshot(options);
++  }
++
++  let result = {};
++  const baselineSnapshotPath = path.join(snapshotsDir, `${snapshotIdentifier}.png`);
++  if (!fs.existsSync(baselineSnapshotPath)) {
++    fs.mkdirSync(path.dirname(baselineSnapshotPath), { recursive: true });
++    writeFileWithHooks({
++      pathToFile: baselineSnapshotPath,
++      content: receivedImageBuffer,
++      runtimeHooksPath,
++      testPath,
++      currentTestName,
++    });
++    return { added: true };
++  }
++
++  const receivedSnapshotPath = path.join(receivedDir, `${snapshotIdentifier}${receivedPostfix}.png`);
++  fs.rmSync(receivedSnapshotPath, { recursive: true, force: true });
++
++  const diffOutputPath = path.join(diffDir, `${snapshotIdentifier}-diff.png`);
++  fs.rmSync(diffOutputPath, { recursive: true, force: true });
++
++  const diffConfig = Object.assign({}, defaultPixelmatchDiffConfig, customDiffConfig);
++  const compareOptions = toCompareOptions(diffConfig);
++
++  const baselineImageBuffer = fs.readFileSync(baselineSnapshotPath);
++  // Only the headers: the pixels are not decompressed here.
++  const receivedInfo = anyformat.readImageInfoSync(receivedImageBuffer, INFO_OPTIONS);
++  const baselineInfo = anyformat.readImageInfoSync(baselineImageBuffer, INFO_OPTIONS);
++  const hasSizeMismatch = (
++    receivedInfo.height !== baselineInfo.height ||
++    receivedInfo.width !== baselineInfo.width
++  );
++  const imageDimensions = {
++    receivedHeight: receivedInfo.height,
++    receivedWidth: receivedInfo.width,
++    baselineHeight: baselineInfo.height,
++    baselineWidth: baselineInfo.width,
++  };
++
++  // The raw images and the diff image are made only when they are necessary.
++  let receivedImage = null;
++  let baselineImage = null;
++  let diffImage = null;
++  let diffPixelCount;
++  if (hasSizeMismatch) {
++    [receivedImage, baselineImage] = alignRawImagesToSameSize(
++      anyformat.decodeSync(receivedImageBuffer, DECODE_OPTIONS),
++      anyformat.decodeSync(baselineImageBuffer, DECODE_OPTIONS)
++    );
++    ({ diffImage, diffPixels: diffPixelCount } = anyformat.compareImagesSync(
++      receivedImage, baselineImage, Object.assign({}, compareOptions, { diff: 'raw' })
++    ));
++  } else if (Buffer.compare(receivedImageBuffer, baselineImageBuffer) === 0) {
++    // Byte-identical files have identical pixels: no decode and no compare.
++    // The stock code has no such shortcut. The headers were checked above.
++    diffPixelCount = 0;
++  } else if (FLOW === 'two-call') {
++    // One call decodes both files in parallel and compares them. It returns
++    // only the count; a failure decodes and compares again below.
++    diffPixelCount = anyformat.compareImagesSync(
++      receivedImageBuffer, baselineImageBuffer, compareOptions
++    ).diffPixels;
++  } else {
++    // One call decodes both files in parallel, compares them, and returns the
++    // diff image and the decoded pixels, which a failure needs for the
++    // composite.
++    ({
++      diffPixels: diffPixelCount,
++      diffImage,
++      decodedA: receivedImage,
++      decodedB: baselineImage,
++    } = anyformat.compareImagesSync(
++      receivedImageBuffer,
++      baselineImageBuffer,
++      Object.assign({}, compareOptions, { diff: 'raw', decoded: true })
++    ));
++  }
++  const imageWidth = Math.max(receivedInfo.width, baselineInfo.width);
++  const imageHeight = Math.max(receivedInfo.height, baselineInfo.height);
++
++  const totalPixels = imageWidth * imageHeight;
++
++  const {
++    pass,
++    diffSize,
++    diffRatio,
++  } = shouldFail({
++    totalPixels,
++    diffPixelCount,
++    hasSizeMismatch,
++    allowSizeMismatch,
++    failureThresholdType,
++    failureThreshold,
++  });
++
++  if (isFailure({ pass, updateSnapshot })) {
++    if (storeReceivedOnFailure) {
++      fs.mkdirSync(path.dirname(receivedSnapshotPath), { recursive: true });
++      writeFileWithHooks({
++        pathToFile: receivedSnapshotPath,
++        content: receivedImageBuffer,
++        runtimeHooksPath,
++        testPath,
++        currentTestName,
++      });
++      result = { receivedSnapshotPath };
++    }
++
++    if (!diffImage) {
++      // The 'two-call' flow and the byte-identical shortcut have no pixels yet.
++      receivedImage = anyformat.decodeSync(receivedImageBuffer, DECODE_OPTIONS);
++      baselineImage = anyformat.decodeSync(baselineImageBuffer, DECODE_OPTIONS);
++      ({ diffImage } = anyformat.compareImagesSync(
++        receivedImage, baselineImage, Object.assign({}, compareOptions, { diff: 'raw' })
++      ));
++    }
++
++    fs.mkdirSync(path.dirname(diffOutputPath), { recursive: true });
++    const composer = composeDiff({
++      diffDirection, baselineImage, diffImage, receivedImage, imageWidth, imageHeight, onlyDiff,
++    });
++
++    const compositeResultImage = composeRawImage(composer.getParams());
++    const pngBuffer = anyformat.encodeSync(compositeResultImage, ENCODE_OPTIONS);
++    writeFileWithHooks({
++      pathToFile: diffOutputPath,
++      content: pngBuffer,
++      runtimeHooksPath,
++      testPath,
++      currentTestName,
++    });
++
++    result = {
++      ...result,
++      pass: false,
++      diffSize,
++      imageDimensions,
++      diffOutputPath,
++      diffRatio,
++      diffPixelCount,
++      imgSrcString: `data:image/png;base64,${pngBuffer.toString('base64')}`,
++    };
++  } else if (shouldUpdate({ pass, updateSnapshot, updatePassedSnapshot })) {
++    fs.mkdirSync(path.dirname(baselineSnapshotPath), { recursive: true });
++    writeFileWithHooks({
++      pathToFile: baselineSnapshotPath,
++      content: receivedImageBuffer,
++      runtimeHooksPath,
++      testPath,
++      currentTestName,
++    });
++    result = { updated: true };
++  } else {
++    result = {
++      pass,
++      diffSize,
++      diffRatio,
++      diffPixelCount,
++      diffOutputPath,
++    };
++  }
++  return result;
++}
++
+ function runDiffImageToSnapshot(options) {
+   options.receivedImageBuffer = options.receivedImageBuffer.toString('base64');
+ 

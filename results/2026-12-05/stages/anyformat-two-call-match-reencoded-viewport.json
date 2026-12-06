@@ -1,0 +1,68 @@
+{
+ "variant": "anyformat",
+ "scenario": "match-reencoded",
+ "kind": "viewport",
+ "cases": 24,
+ "rayonThreads": "default",
+ "flow": "two-call",
+ "compression": "fast",
+ "medianMsPerPass": {
+  "info": 0.52935,
+  "equals": 0.026613500000000002,
+  "compare": 90.73398550000002
+ },
+ "diffBytes": null,
+ "passes": [
+  {
+   "info": 0.5893800000000001,
+   "equals": 0.023318000000000002,
+   "compare": 87.162639
+  },
+  {
+   "info": 0.543836,
+   "equals": 0.026217999999999998,
+   "compare": 91.444657
+  },
+  {
+   "info": 0.514864,
+   "equals": 0.040805,
+   "compare": 93.35920699999997
+  },
+  {
+   "info": 0.601096,
+   "equals": 0.02767,
+   "compare": 83.254146
+  },
+  {
+   "info": 0.6920649999999999,
+   "equals": 0.027114999999999993,
+   "compare": 89.47979
+  },
+  {
+   "info": 0.75317,
+   "equals": 0.031021,
+   "compare": 90.02331400000001
+  },
+  {
+   "info": 0.5102559999999999,
+   "equals": 0.027009000000000005,
+   "compare": 91.604216
+  },
+  {
+   "info": 0.4702619999999999,
+   "equals": 0.024773000000000003,
+   "compare": 96.25931200000004
+  },
+  {
+   "info": 0.46114499999999997,
+   "equals": 0.023379000000000004,
+   "compare": 86.64455299999999
+  },
+  {
+   "info": 0.458415,
+   "equals": 0.02470799999999999,
+   "compare": 93.75642400000001
+  }
+ ],
+ "totalMsPerPass": 91.28994900000002
+}

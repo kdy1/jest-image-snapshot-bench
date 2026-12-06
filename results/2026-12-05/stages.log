@@ -1,0 +1,73 @@
+== 2026-12-05T17:00:34Z load: 1.26 1.41 1.60 max-cpu: 6.1
+stock match-reencoded component (30 cases): total 106.8 ms | read-received 48.7, read-baseline 46.5, compare 11.7
+anyformat rayon=default flow=one-call compression=fast match-reencoded component (30 cases): total 25.4 ms | info 0.3, equals 0.0, compare 25.1
+anyformat rayon=1 flow=one-call compression=fast match-reencoded component (30 cases): total 36.4 ms | info 0.2, equals 0.0, compare 36.1
+anyformat rayon=default flow=two-call compression=fast match-reencoded component (30 cases): total 20.1 ms | info 0.4, equals 0.0, compare 19.6
+anyformat rayon=1 flow=two-call compression=fast match-reencoded component (30 cases): total 28.1 ms | info 0.2, equals 0.0, compare 27.9
+== 2026-12-05T17:00:37Z load: 1.26 1.41 1.60 max-cpu: 6.1
+stock match-reencoded viewport (24 cases): total 630.8 ms | read-received 290.3, read-baseline 267.0, compare 73.6
+anyformat rayon=default flow=one-call compression=fast match-reencoded viewport (24 cases): total 116.3 ms | info 0.5, equals 0.0, compare 115.8
+anyformat rayon=1 flow=one-call compression=fast match-reencoded viewport (24 cases): total 201.2 ms | info 0.5, equals 0.0, compare 200.7
+anyformat rayon=default flow=two-call compression=fast match-reencoded viewport (24 cases): total 91.3 ms | info 0.5, equals 0.0, compare 90.7
+anyformat rayon=1 flow=two-call compression=fast match-reencoded viewport (24 cases): total 145.7 ms | info 0.4, equals 0.0, compare 145.2
+== 2026-12-05T17:00:52Z load: 1.36 1.42 1.61 max-cpu: 200
+stock match-reencoded fullpage (6 cases): total 1083.5 ms | read-received 466.6, read-baseline 456.4, compare 160.5
+anyformat rayon=default flow=one-call compression=fast match-reencoded fullpage (6 cases): total 199.0 ms | info 0.2, equals 0.0, compare 198.8
+anyformat rayon=1 flow=one-call compression=fast match-reencoded fullpage (6 cases): total 407.9 ms | info 3.5, equals 0.0, compare 404.4
+anyformat rayon=default flow=two-call compression=fast match-reencoded fullpage (6 cases): total 139.5 ms | info 0.3, equals 0.0, compare 139.3
+anyformat rayon=1 flow=two-call compression=fast match-reencoded fullpage (6 cases): total 247.3 ms | info 0.2, equals 0.0, compare 247.1
+== 2026-12-05T17:01:18Z load: 1.88 1.55 1.64 max-cpu: 100
+stock mismatch component (30 cases): total 328.8 ms | read-received 47.7, read-baseline 46.0, compare 31.9, composite 8.6, encode 190.2, base64 2.0, write 2.4 | diff bytes 3480150
+anyformat rayon=default flow=one-call compression=fast mismatch component (30 cases): total 76.4 ms | info 0.4, equals 0.0, compare 23.1, composite 4.3, encode 46.1, base64 0.8, write 1.7 | diff bytes 1836726
+anyformat rayon=1 flow=one-call compression=fast mismatch component (30 cases): total 87.6 ms | info 0.4, equals 0.0, compare 36.8, composite 3.5, encode 44.4, base64 0.8, write 1.6 | diff bytes 1836726
+anyformat rayon=default flow=two-call compression=fast mismatch component (30 cases): total 104.1 ms | info 0.4, equals 0.0, compare 18.0, decode2 23.8, compare-diff 9.6, composite 4.2, encode 45.6, base64 0.7, write 1.8 | diff bytes 1836726
+anyformat rayon=1 flow=two-call compression=fast mismatch component (30 cases): total 116.5 ms | info 0.6, equals 0.0, compare 29.5, decode2 22.5, compare-diff 13.5, composite 3.9, encode 44.1, base64 0.7, write 1.7 | diff bytes 1836726
+== 2026-12-05T17:01:27Z load: 1.75 1.53 1.64 max-cpu: 6.1
+stock mismatch viewport (24 cases): total 2110.4 ms | read-received 267.9, read-baseline 275.5, compare 243.1, composite 50.1, encode 1260.0, base64 3.5, write 10.3 | diff bytes 26777339
+anyformat rayon=default flow=one-call compression=fast mismatch viewport (24 cases): total 435.9 ms | info 0.8, equals 0.0, compare 132.4, composite 42.4, encode 247.5, base64 8.5, write 4.3 | diff bytes 8987665
+anyformat rayon=1 flow=one-call compression=fast mismatch viewport (24 cases): total 578.6 ms | info 0.9, equals 0.0, compare 279.4, composite 36.3, encode 247.7, base64 9.5, write 4.7 | diff bytes 8987665
+anyformat rayon=default flow=two-call compression=fast mismatch viewport (24 cases): total 616.0 ms | info 0.8, equals 0.1, compare 109.2, decode2 157.5, compare-diff 41.2, composite 41.3, encode 252.4, base64 8.8, write 4.7 | diff bytes 8987665
+anyformat rayon=1 flow=two-call compression=fast mismatch viewport (24 cases): total 804.6 ms | info 0.8, equals 0.0, compare 228.4, decode2 154.2, compare-diff 120.9, composite 39.3, encode 246.6, base64 9.6, write 4.9 | diff bytes 8987665
+== 2026-12-05T17:02:22Z load: 1.67 1.56 1.64 max-cpu: 6.1
+stock mismatch fullpage (6 cases): total 3805.8 ms | read-received 442.9, read-baseline 448.6, compare 291.5, composite 134.0, encode 2466.0, base64 5.3, write 17.6 | diff bytes 60117827
+anyformat rayon=default flow=one-call compression=fast mismatch fullpage (6 cases): total 1076.1 ms | info 0.3, equals 0.3, compare 197.4, composite 134.0, encode 733.3, base64 4.5, write 6.3 | diff bytes 25843436
+anyformat rayon=1 flow=one-call compression=fast mismatch fullpage (6 cases): total 1317.3 ms | info 0.3, equals 0.3, compare 445.3, composite 139.2, encode 722.5, base64 2.0, write 7.8 | diff bytes 25843436
+anyformat rayon=default flow=two-call compression=fast mismatch fullpage (6 cases): total 1335.3 ms | info 0.3, equals 0.3, compare 138.2, decode2 266.6, compare-diff 50.1, composite 135.0, encode 732.5, base64 4.2, write 8.2 | diff bytes 25843436
+anyformat rayon=1 flow=two-call compression=fast mismatch fullpage (6 cases): total 1590.8 ms | info 0.3, equals 0.3, compare 291.4, decode2 260.3, compare-diff 152.1, composite 134.8, encode 737.5, base64 4.5, write 9.7 | diff bytes 25843436
+== 2026-12-05T17:04:13Z load: 1.17 1.41 1.57 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=none mismatch component (30 cases): total 92.0 ms | info 0.4, equals 0.0, compare 18.8, decode2 25.7, compare-diff 10.5, composite 5.2, encode 18.5, base64 3.1, write 9.7 | diff bytes 43214550
+== 2026-12-05T17:04:14Z load: 1.16 1.40 1.57 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=none mismatch viewport (24 cases): total 752.5 ms | info 1.0, equals 0.1, compare 109.1, decode2 158.8, compare-diff 44.0, composite 38.6, encode 142.2, base64 29.5, write 229.2 | diff bytes 265462872
+== 2026-12-05T17:04:23Z load: 1.14 1.40 1.57 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=none mismatch fullpage (6 cases): total 2246.3 ms | info 0.3, equals 0.3, compare 137.7, decode2 268.1, compare-diff 47.0, composite 130.9, encode 573.6, base64 141.5, write 947.0 | diff bytes 452127522
+== 2026-12-05T17:04:51Z load: 1.43 1.44 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=fastest mismatch component (30 cases): total 86.4 ms | info 0.4, equals 0.0, compare 17.6, decode2 22.5, compare-diff 9.3, composite 4.6, encode 28.4, base64 1.4, write 2.1 | diff bytes 2759027
+== 2026-12-05T17:04:52Z load: 1.43 1.44 1.58 max-cpu: 6.6
+anyformat rayon=default flow=two-call compression=fastest mismatch viewport (24 cases): total 566.7 ms | info 0.8, equals 0.1, compare 110.9, decode2 155.6, compare-diff 42.9, composite 52.9, encode 176.5, base64 21.1, write 5.9 | diff bytes 15079003
+== 2026-12-05T17:04:59Z load: 1.63 1.48 1.59 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=fastest mismatch fullpage (6 cases): total 1082.2 ms | info 0.3, equals 0.3, compare 139.4, decode2 265.0, compare-diff 50.1, composite 134.8, encode 476.1, base64 6.2, write 10.2 | diff bytes 49546634
+== 2026-12-05T17:05:12Z load: 1.49 1.46 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=fast mismatch component (30 cases): total 103.1 ms | info 0.4, equals 0.0, compare 18.2, decode2 23.4, compare-diff 9.7, composite 4.2, encode 44.6, base64 0.7, write 1.9 | diff bytes 1836726
+== 2026-12-05T17:05:14Z load: 1.49 1.46 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=fast mismatch viewport (24 cases): total 618.4 ms | info 0.8, equals 0.0, compare 108.1, decode2 157.2, compare-diff 43.3, composite 42.0, encode 252.3, base64 9.7, write 4.9 | diff bytes 8987665
+== 2026-12-05T17:05:21Z load: 1.58 1.48 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=fast mismatch fullpage (6 cases): total 1316.6 ms | info 0.3, equals 0.3, compare 135.5, decode2 254.2, compare-diff 48.9, composite 135.5, encode 730.7, base64 4.1, write 7.3 | diff bytes 25843436
+== 2026-12-05T17:05:37Z load: 1.60 1.49 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=balanced mismatch component (30 cases): total 142.5 ms | info 0.4, equals 0.0, compare 18.2, decode2 22.9, compare-diff 10.1, composite 4.1, encode 84.4, base64 0.6, write 1.7 | diff bytes 1704648
+== 2026-12-05T17:05:39Z load: 1.60 1.49 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=balanced mismatch viewport (24 cases): total 811.7 ms | info 0.8, equals 0.0, compare 107.6, decode2 158.8, compare-diff 43.5, composite 41.7, encode 445.1, base64 9.5, write 4.7 | diff bytes 8260294
+== 2026-12-05T17:05:49Z load: 1.59 1.49 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=balanced mismatch fullpage (6 cases): total 2118.3 ms | info 0.3, equals 0.3, compare 138.4, decode2 258.9, compare-diff 44.6, composite 134.4, encode 1526.7, base64 3.7, write 11.1 | diff bytes 21004910
+== 2026-12-05T17:06:14Z load: 1.54 1.49 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=high mismatch component (30 cases): total 586.0 ms | info 0.5, equals 0.0, compare 24.7, decode2 24.5, compare-diff 13.5, composite 4.9, encode 515.4, base64 0.6, write 1.9 | diff bytes 1681020
+== 2026-12-05T17:06:22Z load: 1.49 1.48 1.58 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=high mismatch viewport (24 cases): total 3043.1 ms | info 0.8, equals 0.0, compare 107.0, decode2 154.8, compare-diff 42.1, composite 41.2, encode 2682.0, base64 9.6, write 5.7 | diff bytes 8083413
+== 2026-12-05T17:06:58Z load: 1.27 1.42 1.55 max-cpu: 6.1
+anyformat rayon=default flow=two-call compression=high mismatch fullpage (6 cases): total 10582.9 ms | info 0.3, equals 0.3, compare 137.4, decode2 257.9, compare-diff 47.5, composite 137.6, encode 9994.7, base64 2.1, write 5.2 | diff bytes 19785340
+== 2026-12-05T17:09:05Z load: 1.19 1.33 1.50 max-cpu: 6.1
+compare outputs, rayon=default, component (32 cases), ms per pass (median): count 19.7, diff-raw 24.6, decoded 23.2, diff-raw+decoded 26.6
+compare outputs, rayon=default, viewport (24 cases), ms per pass (median): count 93.6, diff-raw 98.9, decoded 105.6, diff-raw+decoded 117.5
+compare outputs, rayon=default, fullpage (8 cases), ms per pass (median): count 182.3, diff-raw 222.0, decoded 231.8, diff-raw+decoded 274.4
+compare outputs, rayon=1, component (32 cases), ms per pass (median): count 30.0, diff-raw 35.9, decoded 32.4, diff-raw+decoded 38.6
+compare outputs, rayon=1, viewport (24 cases), ms per pass (median): count 196.1, diff-raw 241.0, decoded 216.0, diff-raw+decoded 264.1
+compare outputs, rayon=1, fullpage (8 cases), ms per pass (median): count 324.6, diff-raw 463.3, decoded 377.1, diff-raw+decoded 529.6

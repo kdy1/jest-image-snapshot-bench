@@ -1,0 +1,68 @@
+{
+ "variant": "anyformat",
+ "scenario": "match-reencoded",
+ "kind": "fullpage",
+ "cases": 6,
+ "rayonThreads": "1",
+ "flow": "two-call",
+ "compression": "fast",
+ "medianMsPerPass": {
+  "info": 0.22780650000000002,
+  "equals": 0.009914999999999998,
+  "compare": 247.076824
+ },
+ "diffBytes": null,
+ "passes": [
+  {
+   "info": 0.243444,
+   "equals": 0.017535,
+   "compare": 247.23846100000003
+  },
+  {
+   "info": 0.228963,
+   "equals": 0.016,
+   "compare": 247.176743
+  },
+  {
+   "info": 0.21334300000000003,
+   "equals": 0.008742,
+   "compare": 247.323471
+  },
+  {
+   "info": 0.22665000000000002,
+   "equals": 0.009921999999999999,
+   "compare": 245.254607
+  },
+  {
+   "info": 0.22264899999999999,
+   "equals": 0.011038999999999998,
+   "compare": 245.62344900000002
+  },
+  {
+   "info": 0.272591,
+   "equals": 0.009485,
+   "compare": 246.30277900000002
+  },
+  {
+   "info": 0.212021,
+   "equals": 0.008545,
+   "compare": 245.866291
+  },
+  {
+   "info": 0.224438,
+   "equals": 0.010170000000000002,
+   "compare": 248.05711300000002
+  },
+  {
+   "info": 0.23214200000000002,
+   "equals": 0.008919999999999999,
+   "compare": 246.97690500000002
+  },
+  {
+   "info": 0.2363,
+   "equals": 0.009907999999999998,
+   "compare": 248.159248
+  }
+ ],
+ "totalMsPerPass": 247.31454549999998
+}

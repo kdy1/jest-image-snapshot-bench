@@ -1,0 +1,208 @@
+== 2026-12-05T15:37:16Z load: 1.83 1.71 2.68 max-cpu: 6.1
+== 2026-12-05T15:37:16.087Z workers1 round 0 load 1.83 1.71 2.68 max-cpu 50.0
+workers1 round 0 (warmup) match-child-stock-w1: 5.879 s
+workers1 round 0 (warmup) match-child-anyformat-w1: 2.046 s
+workers1 round 0 (warmup) match-inprocess-stock-w1: 45.601 s
+workers1 round 0 (warmup) match-inprocess-anyformat-w1: 0.438 s
+workers1 round 0 (warmup) match-reencoded-child-stock-w1: 5.916 s
+workers1 round 0 (warmup) match-reencoded-child-anyformat-w1: 2.571 s
+workers1 round 0 (warmup) match-reencoded-child-anyformat-rayon1-w1: 2.892 s
+workers1 round 0 (warmup) match-reencoded-inprocess-stock-w1: 48.128 s
+workers1 round 0 (warmup) match-reencoded-inprocess-anyformat-w1: 0.740 s
+workers1 round 0 (warmup) match-reencoded-inprocess-anyformat-rayon1-w1: 0.923 s
+workers1 round 0 (warmup) mismatch-child-stock-w1: 12.700 s
+workers1 round 0 (warmup) mismatch-child-anyformat-w1: 5.499 s
+workers1 round 0 (warmup) mismatch-child-anyformat-rayon1-w1: 6.161 s
+workers1 round 0 (warmup) mismatch-inprocess-anyformat-w1: 3.048 s
+workers1 round 0 (warmup) mismatch-inprocess-anyformat-rayon1-w1: 3.559 s
+== 2026-12-05T15:39:42.207Z workers1 round 1 load 1.38 1.53 2.46 max-cpu 6.1
+workers1 round 1 (warmup) match-child-anyformat-w1: 2.012 s
+workers1 round 1 (warmup) match-inprocess-stock-w1: 45.904 s
+workers1 round 1 (warmup) match-inprocess-anyformat-w1: 0.432 s
+workers1 round 1 (warmup) match-reencoded-child-stock-w1: 5.892 s
+workers1 round 1 (warmup) match-reencoded-child-anyformat-w1: 2.580 s
+workers1 round 1 (warmup) match-reencoded-child-anyformat-rayon1-w1: 2.910 s
+workers1 round 1 (warmup) match-reencoded-inprocess-stock-w1: 54.076 s
+workers1 round 1 (warmup) match-reencoded-inprocess-anyformat-w1: 0.792 s
+workers1 round 1 (warmup) match-reencoded-inprocess-anyformat-rayon1-w1: 0.923 s
+workers1 round 1 (warmup) mismatch-child-stock-w1: 12.706 s
+workers1 round 1 (warmup) mismatch-child-anyformat-w1: 5.546 s
+workers1 round 1 (warmup) mismatch-child-anyformat-rayon1-w1: 6.205 s
+workers1 round 1 (warmup) mismatch-inprocess-anyformat-w1: 2.968 s
+workers1 round 1 (warmup) mismatch-inprocess-anyformat-rayon1-w1: 3.581 s
+workers1 round 1 (warmup) match-child-stock-w1: 5.919 s
+== 2026-12-05T15:42:14.666Z workers1 round 2 load 1.14 1.38 2.26 max-cpu 6.1
+workers1 round 2 match-inprocess-stock-w1: 45.600 s
+workers1 round 2 match-inprocess-anyformat-w1: 0.434 s
+workers1 round 2 match-reencoded-child-stock-w1: 5.936 s
+workers1 round 2 match-reencoded-child-anyformat-w1: 2.579 s
+workers1 round 2 match-reencoded-child-anyformat-rayon1-w1: 2.951 s
+workers1 round 2 match-reencoded-inprocess-stock-w1: 49.378 s
+workers1 round 2 match-reencoded-inprocess-anyformat-w1: 0.731 s
+workers1 round 2 match-reencoded-inprocess-anyformat-rayon1-w1: 0.942 s
+workers1 round 2 mismatch-child-stock-w1: 12.729 s
+workers1 round 2 mismatch-child-anyformat-w1: 5.568 s
+workers1 round 2 mismatch-child-anyformat-rayon1-w1: 6.196 s
+workers1 round 2 mismatch-inprocess-anyformat-w1: 3.081 s
+workers1 round 2 mismatch-inprocess-anyformat-rayon1-w1: 3.581 s
+workers1 round 2 match-child-stock-w1: 5.918 s
+workers1 round 2 match-child-anyformat-w1: 2.049 s
+== 2026-12-05T15:44:42.352Z workers1 round 3 load 1.25 1.34 2.11 max-cpu 6.1
+workers1 round 3 match-inprocess-anyformat-w1: 0.431 s
+workers1 round 3 match-reencoded-child-stock-w1: 5.918 s
+workers1 round 3 match-reencoded-child-anyformat-w1: 2.516 s
+workers1 round 3 match-reencoded-child-anyformat-rayon1-w1: 2.869 s
+workers1 round 3 match-reencoded-inprocess-stock-w1: 48.587 s
+workers1 round 3 match-reencoded-inprocess-anyformat-w1: 0.769 s
+workers1 round 3 match-reencoded-inprocess-anyformat-rayon1-w1: 0.937 s
+workers1 round 3 mismatch-child-stock-w1: 12.707 s
+workers1 round 3 mismatch-child-anyformat-w1: 5.512 s
+workers1 round 3 mismatch-child-anyformat-rayon1-w1: 6.088 s
+workers1 round 3 mismatch-inprocess-anyformat-w1: 3.032 s
+workers1 round 3 mismatch-inprocess-anyformat-rayon1-w1: 3.615 s
+workers1 round 3 match-child-stock-w1: 5.895 s
+workers1 round 3 match-child-anyformat-w1: 2.050 s
+workers1 round 3 match-inprocess-stock-w1: 45.191 s
+== 2026-12-05T15:47:08.483Z workers1 round 4 load 1.18 1.27 1.97 max-cpu 6.1
+workers1 round 4 match-reencoded-child-stock-w1: 5.858 s
+workers1 round 4 match-reencoded-child-anyformat-w1: 2.556 s
+workers1 round 4 match-reencoded-child-anyformat-rayon1-w1: 2.903 s
+workers1 round 4 match-reencoded-inprocess-stock-w1: 48.390 s
+workers1 round 4 match-reencoded-inprocess-anyformat-w1: 0.776 s
+workers1 round 4 match-reencoded-inprocess-anyformat-rayon1-w1: 0.940 s
+workers1 round 4 mismatch-child-stock-w1: 12.712 s
+workers1 round 4 mismatch-child-anyformat-w1: 5.511 s
+workers1 round 4 mismatch-child-anyformat-rayon1-w1: 6.119 s
+workers1 round 4 mismatch-inprocess-anyformat-w1: 3.155 s
+workers1 round 4 mismatch-inprocess-anyformat-rayon1-w1: 3.483 s
+workers1 round 4 match-child-stock-w1: 5.845 s
+workers1 round 4 match-child-anyformat-w1: 2.114 s
+workers1 round 4 match-inprocess-stock-w1: 45.147 s
+workers1 round 4 match-inprocess-anyformat-w1: 0.437 s
+== 2026-12-05T15:49:34.445Z workers1 round 5 load 1.14 1.27 1.87 max-cpu 6.1
+workers1 round 5 match-reencoded-child-anyformat-w1: 2.525 s
+workers1 round 5 match-reencoded-child-anyformat-rayon1-w1: 2.926 s
+workers1 round 5 match-reencoded-inprocess-stock-w1: 48.024 s
+workers1 round 5 match-reencoded-inprocess-anyformat-w1: 0.708 s
+workers1 round 5 match-reencoded-inprocess-anyformat-rayon1-w1: 0.924 s
+workers1 round 5 mismatch-child-stock-w1: 12.739 s
+workers1 round 5 mismatch-child-anyformat-w1: 5.536 s
+workers1 round 5 mismatch-child-anyformat-rayon1-w1: 6.137 s
+workers1 round 5 mismatch-inprocess-anyformat-w1: 3.049 s
+workers1 round 5 mismatch-inprocess-anyformat-rayon1-w1: 3.511 s
+workers1 round 5 match-child-stock-w1: 5.894 s
+workers1 round 5 match-child-anyformat-w1: 2.104 s
+workers1 round 5 match-inprocess-stock-w1: 45.522 s
+workers1 round 5 match-inprocess-anyformat-w1: 0.433 s
+workers1 round 5 match-reencoded-child-stock-w1: 5.924 s
+== 2026-12-05T15:52:00.419Z workers1 round 6 load 1.36 1.38 1.83 max-cpu 6.1
+workers1 round 6 match-reencoded-child-anyformat-rayon1-w1: 2.882 s
+workers1 round 6 match-reencoded-inprocess-stock-w1: 49.158 s
+workers1 round 6 match-reencoded-inprocess-anyformat-w1: 0.790 s
+workers1 round 6 match-reencoded-inprocess-anyformat-rayon1-w1: 0.935 s
+workers1 round 6 mismatch-child-stock-w1: 12.734 s
+workers1 round 6 mismatch-child-anyformat-w1: 5.515 s
+workers1 round 6 mismatch-child-anyformat-rayon1-w1: 6.186 s
+workers1 round 6 mismatch-inprocess-anyformat-w1: 3.013 s
+workers1 round 6 mismatch-inprocess-anyformat-rayon1-w1: 3.540 s
+workers1 round 6 match-child-stock-w1: 5.923 s
+workers1 round 6 match-child-anyformat-w1: 2.061 s
+workers1 round 6 match-inprocess-stock-w1: 44.883 s
+workers1 round 6 match-inprocess-anyformat-w1: 0.424 s
+workers1 round 6 match-reencoded-child-stock-w1: 5.945 s
+workers1 round 6 match-reencoded-child-anyformat-w1: 2.569 s
+== 2026-12-05T15:54:26.992Z workers1 round 7 load 1.28 1.33 1.74 max-cpu 6.1
+workers1 round 7 match-reencoded-inprocess-stock-w1: 48.951 s
+workers1 round 7 match-reencoded-inprocess-anyformat-w1: 0.760 s
+workers1 round 7 match-reencoded-inprocess-anyformat-rayon1-w1: 0.948 s
+workers1 round 7 mismatch-child-stock-w1: 12.727 s
+workers1 round 7 mismatch-child-anyformat-w1: 5.504 s
+workers1 round 7 mismatch-child-anyformat-rayon1-w1: 6.128 s
+workers1 round 7 mismatch-inprocess-anyformat-w1: 3.053 s
+workers1 round 7 mismatch-inprocess-anyformat-rayon1-w1: 3.513 s
+workers1 round 7 match-child-stock-w1: 5.886 s
+workers1 round 7 match-child-anyformat-w1: 2.019 s
+workers1 round 7 match-inprocess-stock-w1: 45.487 s
+workers1 round 7 match-inprocess-anyformat-w1: 0.435 s
+workers1 round 7 match-reencoded-child-stock-w1: 5.908 s
+workers1 round 7 match-reencoded-child-anyformat-w1: 2.543 s
+workers1 round 7 match-reencoded-child-anyformat-rayon1-w1: 2.890 s
+== 2026-12-05T15:56:53.758Z workers1 round 8 load 1.11 1.26 1.65 max-cpu 6.1
+workers1 round 8 match-reencoded-inprocess-anyformat-w1: 0.714 s
+workers1 round 8 match-reencoded-inprocess-anyformat-rayon1-w1: 0.915 s
+workers1 round 8 mismatch-child-stock-w1: 12.686 s
+workers1 round 8 mismatch-child-anyformat-w1: 5.538 s
+workers1 round 8 mismatch-child-anyformat-rayon1-w1: 6.221 s
+workers1 round 8 mismatch-inprocess-anyformat-w1: 3.133 s
+workers1 round 8 mismatch-inprocess-anyformat-rayon1-w1: 3.580 s
+workers1 round 8 match-child-stock-w1: 5.906 s
+workers1 round 8 match-child-anyformat-w1: 2.023 s
+workers1 round 8 match-inprocess-stock-w1: 45.124 s
+workers1 round 8 match-inprocess-anyformat-w1: 0.428 s
+workers1 round 8 match-reencoded-child-stock-w1: 5.952 s
+workers1 round 8 match-reencoded-child-anyformat-w1: 2.631 s
+workers1 round 8 match-reencoded-child-anyformat-rayon1-w1: 2.914 s
+workers1 round 8 match-reencoded-inprocess-stock-w1: 48.981 s
+== 2026-12-05T15:59:20.517Z workers1 round 9 load 1.13 1.20 1.57 max-cpu 6.1
+workers1 round 9 match-reencoded-inprocess-anyformat-rayon1-w1: 0.920 s
+workers1 round 9 mismatch-child-stock-w1: 12.744 s
+workers1 round 9 mismatch-child-anyformat-w1: 5.534 s
+workers1 round 9 mismatch-child-anyformat-rayon1-w1: 6.184 s
+workers1 round 9 mismatch-inprocess-anyformat-w1: 3.059 s
+workers1 round 9 mismatch-inprocess-anyformat-rayon1-w1: 3.551 s
+workers1 round 9 match-child-stock-w1: 5.866 s
+workers1 round 9 match-child-anyformat-w1: 2.059 s
+workers1 round 9 match-inprocess-stock-w1: 51.726 s
+workers1 round 9 match-inprocess-anyformat-w1: 0.422 s
+workers1 round 9 match-reencoded-child-stock-w1: 5.868 s
+workers1 round 9 match-reencoded-child-anyformat-w1: 2.573 s
+workers1 round 9 match-reencoded-child-anyformat-rayon1-w1: 2.897 s
+workers1 round 9 match-reencoded-inprocess-stock-w1: 51.779 s
+workers1 round 9 match-reencoded-inprocess-anyformat-w1: 0.742 s
+== 2026-12-05T16:01:56.458Z workers1 round 10 load 1.32 1.23 1.52 max-cpu 6.1
+workers1 round 10 mismatch-child-stock-w1: 12.699 s
+workers1 round 10 mismatch-child-anyformat-w1: 5.518 s
+workers1 round 10 mismatch-child-anyformat-rayon1-w1: 6.181 s
+workers1 round 10 mismatch-inprocess-anyformat-w1: 3.041 s
+workers1 round 10 mismatch-inprocess-anyformat-rayon1-w1: 3.638 s
+workers1 round 10 match-child-stock-w1: 5.854 s
+workers1 round 10 match-child-anyformat-w1: 2.075 s
+workers1 round 10 match-inprocess-stock-w1: 48.772 s
+workers1 round 10 match-inprocess-anyformat-w1: 0.425 s
+workers1 round 10 match-reencoded-child-stock-w1: 5.890 s
+workers1 round 10 match-reencoded-child-anyformat-w1: 2.491 s
+workers1 round 10 match-reencoded-child-anyformat-rayon1-w1: 2.884 s
+workers1 round 10 match-reencoded-inprocess-stock-w1: 48.499 s
+workers1 round 10 match-reencoded-inprocess-anyformat-w1: 0.723 s
+workers1 round 10 match-reencoded-inprocess-anyformat-rayon1-w1: 0.921 s
+== 2026-12-05T16:04:26.085Z workers1 round 11 load 1.13 1.21 1.47 max-cpu 6.1
+workers1 round 11 mismatch-child-anyformat-w1: 5.595 s
+workers1 round 11 mismatch-child-anyformat-rayon1-w1: 6.123 s
+workers1 round 11 mismatch-inprocess-anyformat-w1: 3.022 s
+workers1 round 11 mismatch-inprocess-anyformat-rayon1-w1: 3.550 s
+workers1 round 11 match-child-stock-w1: 5.894 s
+workers1 round 11 match-child-anyformat-w1: 2.033 s
+workers1 round 11 match-inprocess-stock-w1: 45.698 s
+workers1 round 11 match-inprocess-anyformat-w1: 0.432 s
+workers1 round 11 match-reencoded-child-stock-w1: 5.841 s
+workers1 round 11 match-reencoded-child-anyformat-w1: 2.577 s
+workers1 round 11 match-reencoded-child-anyformat-rayon1-w1: 2.856 s
+workers1 round 11 match-reencoded-inprocess-stock-w1: 48.163 s
+workers1 round 11 match-reencoded-inprocess-anyformat-w1: 0.760 s
+workers1 round 11 match-reencoded-inprocess-anyformat-rayon1-w1: 0.941 s
+workers1 round 11 mismatch-child-stock-w1: 12.762 s
+workers1	match-child-stock-w1	mean 5.888	median 5.894	sd 0.026	min 5.845	max 5.923
+workers1	match-child-anyformat-w1	mean 2.059	median 2.055	sd 0.032	min 2.019	max 2.114
+workers1	match-inprocess-stock-w1	mean 46.315	median 45.504	sd 2.201	min 44.883	max 51.726
+workers1	match-inprocess-anyformat-w1	mean 0.430	median 0.431	sd 0.005	min 0.422	max 0.437
+workers1	match-reencoded-child-stock-w1	mean 5.904	median 5.913	sd 0.038	min 5.841	max 5.952
+workers1	match-reencoded-child-anyformat-w1	mean 2.556	median 2.562	sd 0.039	min 2.491	max 2.631
+workers1	match-reencoded-child-anyformat-rayon1-w1	mean 2.897	median 2.894	sd 0.028	min 2.856	max 2.951
+workers1	match-reencoded-inprocess-stock-w1	mean 48.991	median 48.769	sd 1.072	min 48.024	max 51.779
+workers1	match-reencoded-inprocess-anyformat-w1	mean 0.747	median 0.751	sd 0.028	min 0.708	max 0.790
+workers1	match-reencoded-inprocess-anyformat-rayon1-w1	mean 0.932	median 0.936	sd 0.011	min 0.915	max 0.948
+workers1	mismatch-child-stock-w1	mean 12.724	median 12.728	sd 0.023	min 12.686	max 12.762
+workers1	mismatch-child-anyformat-w1	mean 5.533	median 5.526	sd 0.029	min 5.504	max 5.595
+workers1	mismatch-child-anyformat-rayon1-w1	mean 6.156	median 6.159	sd 0.043	min 6.088	max 6.221
+workers1	mismatch-inprocess-anyformat-w1	mean 3.064	median 3.051	sd 0.047	min 3.013	max 3.155
+workers1	mismatch-inprocess-anyformat-rayon1-w1	mean 3.556	median 3.551	sd 0.048	min 3.483	max 3.638

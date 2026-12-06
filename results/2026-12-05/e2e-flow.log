@@ -1,0 +1,325 @@
+== 2026-12-05T14:00:04Z load: 1.41 1.19 1.17 max-cpu: 6.2
+== 2026-12-05T14:00:04.932Z flow round 0 load 1.41 1.19 1.17 max-cpu 33.3
+flow round 0 (warmup) match-child-anyformat-one-call-w8: 0.537 s
+flow round 0 (warmup) match-child-anyformat-two-call-w8: 0.551 s
+flow round 0 (warmup) match-inprocess-anyformat-one-call-w8: 0.327 s
+flow round 0 (warmup) match-inprocess-anyformat-two-call-w8: 0.349 s
+flow round 0 (warmup) match-reencoded-child-anyformat-one-call-w8: 0.719 s
+flow round 0 (warmup) match-reencoded-child-anyformat-two-call-w8: 0.658 s
+flow round 0 (warmup) match-reencoded-inprocess-anyformat-one-call-w8: 0.466 s
+flow round 0 (warmup) match-reencoded-inprocess-anyformat-two-call-w8: 0.399 s
+flow round 0 (warmup) mismatch-child-anyformat-one-call-w8: 1.090 s
+flow round 0 (warmup) mismatch-child-anyformat-two-call-w8: 1.105 s
+flow round 0 (warmup) mismatch-inprocess-anyformat-one-call-w8: 0.714 s
+flow round 0 (warmup) mismatch-inprocess-anyformat-two-call-w8: 0.850 s
+flow round 0 (warmup) match-child-anyformat-one-call-w1: 2.012 s
+flow round 0 (warmup) match-child-anyformat-two-call-w1: 2.051 s
+flow round 0 (warmup) match-inprocess-anyformat-one-call-w1: 0.431 s
+flow round 0 (warmup) match-inprocess-anyformat-two-call-w1: 0.431 s
+flow round 0 (warmup) match-reencoded-child-anyformat-one-call-w1: 2.810 s
+flow round 0 (warmup) match-reencoded-child-anyformat-two-call-w1: 2.571 s
+flow round 0 (warmup) match-reencoded-inprocess-anyformat-one-call-w1: 0.829 s
+flow round 0 (warmup) match-reencoded-inprocess-anyformat-two-call-w1: 0.748 s
+flow round 0 (warmup) mismatch-child-anyformat-one-call-w1: 4.957 s
+flow round 0 (warmup) mismatch-child-anyformat-two-call-w1: 5.457 s
+flow round 0 (warmup) mismatch-inprocess-anyformat-one-call-w1: 2.543 s
+flow round 0 (warmup) mismatch-inprocess-anyformat-two-call-w1: 3.022 s
+== 2026-12-05T14:00:40.577Z flow round 1 load 2.19 1.45 1.26 max-cpu 6.2
+flow round 1 (warmup) match-child-anyformat-two-call-w8: 0.550 s
+flow round 1 (warmup) match-inprocess-anyformat-one-call-w8: 0.333 s
+flow round 1 (warmup) match-inprocess-anyformat-two-call-w8: 0.334 s
+flow round 1 (warmup) match-reencoded-child-anyformat-one-call-w8: 0.680 s
+flow round 1 (warmup) match-reencoded-child-anyformat-two-call-w8: 0.608 s
+flow round 1 (warmup) match-reencoded-inprocess-anyformat-one-call-w8: 0.449 s
+flow round 1 (warmup) match-reencoded-inprocess-anyformat-two-call-w8: 0.407 s
+flow round 1 (warmup) mismatch-child-anyformat-one-call-w8: 1.051 s
+flow round 1 (warmup) mismatch-child-anyformat-two-call-w8: 1.180 s
+flow round 1 (warmup) mismatch-inprocess-anyformat-one-call-w8: 0.778 s
+flow round 1 (warmup) mismatch-inprocess-anyformat-two-call-w8: 0.767 s
+flow round 1 (warmup) match-child-anyformat-one-call-w1: 2.044 s
+flow round 1 (warmup) match-child-anyformat-two-call-w1: 2.026 s
+flow round 1 (warmup) match-inprocess-anyformat-one-call-w1: 0.433 s
+flow round 1 (warmup) match-inprocess-anyformat-two-call-w1: 0.431 s
+flow round 1 (warmup) match-reencoded-child-anyformat-one-call-w1: 2.816 s
+flow round 1 (warmup) match-reencoded-child-anyformat-two-call-w1: 2.497 s
+flow round 1 (warmup) match-reencoded-inprocess-anyformat-one-call-w1: 0.833 s
+flow round 1 (warmup) match-reencoded-inprocess-anyformat-two-call-w1: 0.704 s
+flow round 1 (warmup) mismatch-child-anyformat-one-call-w1: 4.960 s
+flow round 1 (warmup) mismatch-child-anyformat-two-call-w1: 5.540 s
+flow round 1 (warmup) mismatch-inprocess-anyformat-one-call-w1: 2.619 s
+flow round 1 (warmup) mismatch-inprocess-anyformat-two-call-w1: 3.050 s
+flow round 1 (warmup) match-child-anyformat-one-call-w8: 0.545 s
+== 2026-12-05T14:01:16.230Z flow round 2 load 2.53 1.63 1.33 max-cpu 6.2
+flow round 2 match-inprocess-anyformat-one-call-w8: 0.334 s
+flow round 2 match-inprocess-anyformat-two-call-w8: 0.330 s
+flow round 2 match-reencoded-child-anyformat-one-call-w8: 0.660 s
+flow round 2 match-reencoded-child-anyformat-two-call-w8: 0.642 s
+flow round 2 match-reencoded-inprocess-anyformat-one-call-w8: 0.452 s
+flow round 2 match-reencoded-inprocess-anyformat-two-call-w8: 0.395 s
+flow round 2 mismatch-child-anyformat-one-call-w8: 0.986 s
+flow round 2 mismatch-child-anyformat-two-call-w8: 1.043 s
+flow round 2 mismatch-inprocess-anyformat-one-call-w8: 0.674 s
+flow round 2 mismatch-inprocess-anyformat-two-call-w8: 0.741 s
+flow round 2 match-child-anyformat-one-call-w1: 2.019 s
+flow round 2 match-child-anyformat-two-call-w1: 2.018 s
+flow round 2 match-inprocess-anyformat-one-call-w1: 0.429 s
+flow round 2 match-inprocess-anyformat-two-call-w1: 0.425 s
+flow round 2 match-reencoded-child-anyformat-one-call-w1: 2.819 s
+flow round 2 match-reencoded-child-anyformat-two-call-w1: 2.497 s
+flow round 2 match-reencoded-inprocess-anyformat-one-call-w1: 0.835 s
+flow round 2 match-reencoded-inprocess-anyformat-two-call-w1: 0.756 s
+flow round 2 mismatch-child-anyformat-one-call-w1: 4.929 s
+flow round 2 mismatch-child-anyformat-two-call-w1: 5.453 s
+flow round 2 mismatch-inprocess-anyformat-one-call-w1: 2.601 s
+flow round 2 mismatch-inprocess-anyformat-two-call-w1: 3.019 s
+flow round 2 match-child-anyformat-one-call-w8: 0.545 s
+flow round 2 match-child-anyformat-two-call-w8: 0.530 s
+== 2026-12-05T14:01:51.378Z flow round 3 load 2.25 1.68 1.36 max-cpu 6.2
+flow round 3 match-inprocess-anyformat-two-call-w8: 0.330 s
+flow round 3 match-reencoded-child-anyformat-one-call-w8: 0.682 s
+flow round 3 match-reencoded-child-anyformat-two-call-w8: 0.616 s
+flow round 3 match-reencoded-inprocess-anyformat-one-call-w8: 0.451 s
+flow round 3 match-reencoded-inprocess-anyformat-two-call-w8: 0.399 s
+flow round 3 mismatch-child-anyformat-one-call-w8: 0.961 s
+flow round 3 mismatch-child-anyformat-two-call-w8: 1.110 s
+flow round 3 mismatch-inprocess-anyformat-one-call-w8: 0.671 s
+flow round 3 mismatch-inprocess-anyformat-two-call-w8: 0.741 s
+flow round 3 match-child-anyformat-one-call-w1: 2.005 s
+flow round 3 match-child-anyformat-two-call-w1: 2.045 s
+flow round 3 match-inprocess-anyformat-one-call-w1: 0.425 s
+flow round 3 match-inprocess-anyformat-two-call-w1: 0.434 s
+flow round 3 match-reencoded-child-anyformat-one-call-w1: 2.848 s
+flow round 3 match-reencoded-child-anyformat-two-call-w1: 2.508 s
+flow round 3 match-reencoded-inprocess-anyformat-one-call-w1: 0.857 s
+flow round 3 match-reencoded-inprocess-anyformat-two-call-w1: 0.752 s
+flow round 3 mismatch-child-anyformat-one-call-w1: 4.955 s
+flow round 3 mismatch-child-anyformat-two-call-w1: 5.435 s
+flow round 3 mismatch-inprocess-anyformat-one-call-w1: 2.517 s
+flow round 3 mismatch-inprocess-anyformat-two-call-w1: 3.054 s
+flow round 3 match-child-anyformat-one-call-w8: 0.532 s
+flow round 3 match-child-anyformat-two-call-w8: 0.547 s
+flow round 3 match-inprocess-anyformat-one-call-w8: 0.331 s
+== 2026-12-05T14:02:26.602Z flow round 4 load 2.18 1.75 1.40 max-cpu 6.2
+flow round 4 match-reencoded-child-anyformat-one-call-w8: 0.669 s
+flow round 4 match-reencoded-child-anyformat-two-call-w8: 0.615 s
+flow round 4 match-reencoded-inprocess-anyformat-one-call-w8: 0.449 s
+flow round 4 match-reencoded-inprocess-anyformat-two-call-w8: 0.387 s
+flow round 4 mismatch-child-anyformat-one-call-w8: 0.961 s
+flow round 4 mismatch-child-anyformat-two-call-w8: 1.147 s
+flow round 4 mismatch-inprocess-anyformat-one-call-w8: 0.677 s
+flow round 4 mismatch-inprocess-anyformat-two-call-w8: 0.836 s
+flow round 4 match-child-anyformat-one-call-w1: 2.031 s
+flow round 4 match-child-anyformat-two-call-w1: 2.032 s
+flow round 4 match-inprocess-anyformat-one-call-w1: 0.337 s
+flow round 4 match-inprocess-anyformat-two-call-w1: 0.331 s
+flow round 4 match-reencoded-child-anyformat-one-call-w1: 2.780 s
+flow round 4 match-reencoded-child-anyformat-two-call-w1: 2.578 s
+flow round 4 match-reencoded-inprocess-anyformat-one-call-w1: 0.799 s
+flow round 4 match-reencoded-inprocess-anyformat-two-call-w1: 0.718 s
+flow round 4 mismatch-child-anyformat-one-call-w1: 4.963 s
+flow round 4 mismatch-child-anyformat-two-call-w1: 5.462 s
+flow round 4 mismatch-inprocess-anyformat-one-call-w1: 2.524 s
+flow round 4 mismatch-inprocess-anyformat-two-call-w1: 3.106 s
+flow round 4 match-child-anyformat-one-call-w8: 0.558 s
+flow round 4 match-child-anyformat-two-call-w8: 0.538 s
+flow round 4 match-inprocess-anyformat-one-call-w8: 0.330 s
+flow round 4 match-inprocess-anyformat-two-call-w8: 0.327 s
+== 2026-12-05T14:03:01.771Z flow round 5 load 2.10 1.81 1.43 max-cpu 6.2
+flow round 5 match-reencoded-child-anyformat-two-call-w8: 0.632 s
+flow round 5 match-reencoded-inprocess-anyformat-one-call-w8: 0.453 s
+flow round 5 match-reencoded-inprocess-anyformat-two-call-w8: 0.400 s
+flow round 5 mismatch-child-anyformat-one-call-w8: 0.983 s
+flow round 5 mismatch-child-anyformat-two-call-w8: 1.032 s
+flow round 5 mismatch-inprocess-anyformat-one-call-w8: 0.690 s
+flow round 5 mismatch-inprocess-anyformat-two-call-w8: 0.869 s
+flow round 5 match-child-anyformat-one-call-w1: 2.041 s
+flow round 5 match-child-anyformat-two-call-w1: 2.029 s
+flow round 5 match-inprocess-anyformat-one-call-w1: 0.431 s
+flow round 5 match-inprocess-anyformat-two-call-w1: 0.427 s
+flow round 5 match-reencoded-child-anyformat-one-call-w1: 2.849 s
+flow round 5 match-reencoded-child-anyformat-two-call-w1: 2.534 s
+flow round 5 match-reencoded-inprocess-anyformat-one-call-w1: 0.842 s
+flow round 5 match-reencoded-inprocess-anyformat-two-call-w1: 0.760 s
+flow round 5 mismatch-child-anyformat-one-call-w1: 4.959 s
+flow round 5 mismatch-child-anyformat-two-call-w1: 5.504 s
+flow round 5 mismatch-inprocess-anyformat-one-call-w1: 2.521 s
+flow round 5 mismatch-inprocess-anyformat-two-call-w1: 3.007 s
+flow round 5 match-child-anyformat-one-call-w8: 0.536 s
+flow round 5 match-child-anyformat-two-call-w8: 0.531 s
+flow round 5 match-inprocess-anyformat-one-call-w8: 0.331 s
+flow round 5 match-inprocess-anyformat-two-call-w8: 0.332 s
+flow round 5 match-reencoded-child-anyformat-one-call-w8: 0.664 s
+== 2026-12-05T14:03:37.139Z flow round 6 load 2.36 1.93 1.49 max-cpu 6.2
+flow round 6 match-reencoded-inprocess-anyformat-one-call-w8: 0.434 s
+flow round 6 match-reencoded-inprocess-anyformat-two-call-w8: 0.403 s
+flow round 6 mismatch-child-anyformat-one-call-w8: 1.049 s
+flow round 6 mismatch-child-anyformat-two-call-w8: 1.163 s
+flow round 6 mismatch-inprocess-anyformat-one-call-w8: 0.754 s
+flow round 6 mismatch-inprocess-anyformat-two-call-w8: 0.761 s
+flow round 6 match-child-anyformat-one-call-w1: 2.030 s
+flow round 6 match-child-anyformat-two-call-w1: 2.010 s
+flow round 6 match-inprocess-anyformat-one-call-w1: 0.433 s
+flow round 6 match-inprocess-anyformat-two-call-w1: 0.428 s
+flow round 6 match-reencoded-child-anyformat-one-call-w1: 2.779 s
+flow round 6 match-reencoded-child-anyformat-two-call-w1: 2.577 s
+flow round 6 match-reencoded-inprocess-anyformat-one-call-w1: 0.817 s
+flow round 6 match-reencoded-inprocess-anyformat-two-call-w1: 0.751 s
+flow round 6 mismatch-child-anyformat-one-call-w1: 4.987 s
+flow round 6 mismatch-child-anyformat-two-call-w1: 5.514 s
+flow round 6 mismatch-inprocess-anyformat-one-call-w1: 2.565 s
+flow round 6 mismatch-inprocess-anyformat-two-call-w1: 3.003 s
+flow round 6 match-child-anyformat-one-call-w8: 0.533 s
+flow round 6 match-child-anyformat-two-call-w8: 0.547 s
+flow round 6 match-inprocess-anyformat-one-call-w8: 0.329 s
+flow round 6 match-inprocess-anyformat-two-call-w8: 0.334 s
+flow round 6 match-reencoded-child-anyformat-one-call-w8: 0.673 s
+flow round 6 match-reencoded-child-anyformat-two-call-w8: 0.610 s
+== 2026-12-05T14:04:12.635Z flow round 7 load 2.87 2.11 1.57 max-cpu 6.2
+flow round 7 match-reencoded-inprocess-anyformat-two-call-w8: 0.404 s
+flow round 7 mismatch-child-anyformat-one-call-w8: 0.954 s
+flow round 7 mismatch-child-anyformat-two-call-w8: 1.041 s
+flow round 7 mismatch-inprocess-anyformat-one-call-w8: 0.682 s
+flow round 7 mismatch-inprocess-anyformat-two-call-w8: 0.792 s
+flow round 7 match-child-anyformat-one-call-w1: 2.026 s
+flow round 7 match-child-anyformat-two-call-w1: 2.052 s
+flow round 7 match-inprocess-anyformat-one-call-w1: 0.427 s
+flow round 7 match-inprocess-anyformat-two-call-w1: 0.429 s
+flow round 7 match-reencoded-child-anyformat-one-call-w1: 2.873 s
+flow round 7 match-reencoded-child-anyformat-two-call-w1: 2.599 s
+flow round 7 match-reencoded-inprocess-anyformat-one-call-w1: 0.815 s
+flow round 7 match-reencoded-inprocess-anyformat-two-call-w1: 0.717 s
+flow round 7 mismatch-child-anyformat-one-call-w1: 4.930 s
+flow round 7 mismatch-child-anyformat-two-call-w1: 5.469 s
+flow round 7 mismatch-inprocess-anyformat-one-call-w1: 2.569 s
+flow round 7 mismatch-inprocess-anyformat-two-call-w1: 3.063 s
+flow round 7 match-child-anyformat-one-call-w8: 0.541 s
+flow round 7 match-child-anyformat-two-call-w8: 0.535 s
+flow round 7 match-inprocess-anyformat-one-call-w8: 0.334 s
+flow round 7 match-inprocess-anyformat-two-call-w8: 0.332 s
+flow round 7 match-reencoded-child-anyformat-one-call-w8: 0.676 s
+flow round 7 match-reencoded-child-anyformat-two-call-w8: 0.617 s
+flow round 7 match-reencoded-inprocess-anyformat-one-call-w8: 0.470 s
+== 2026-12-05T14:04:47.993Z flow round 8 load 2.03 1.99 1.55 max-cpu 6.2
+flow round 8 mismatch-child-anyformat-one-call-w8: 0.958 s
+flow round 8 mismatch-child-anyformat-two-call-w8: 1.013 s
+flow round 8 mismatch-inprocess-anyformat-one-call-w8: 0.676 s
+flow round 8 mismatch-inprocess-anyformat-two-call-w8: 0.892 s
+flow round 8 match-child-anyformat-one-call-w1: 2.065 s
+flow round 8 match-child-anyformat-two-call-w1: 2.032 s
+flow round 8 match-inprocess-anyformat-one-call-w1: 0.336 s
+flow round 8 match-inprocess-anyformat-two-call-w1: 0.440 s
+flow round 8 match-reencoded-child-anyformat-one-call-w1: 2.903 s
+flow round 8 match-reencoded-child-anyformat-two-call-w1: 2.541 s
+flow round 8 match-reencoded-inprocess-anyformat-one-call-w1: 0.860 s
+flow round 8 match-reencoded-inprocess-anyformat-two-call-w1: 0.707 s
+flow round 8 mismatch-child-anyformat-one-call-w1: 4.950 s
+flow round 8 mismatch-child-anyformat-two-call-w1: 5.486 s
+flow round 8 mismatch-inprocess-anyformat-one-call-w1: 2.556 s
+flow round 8 mismatch-inprocess-anyformat-two-call-w1: 3.046 s
+flow round 8 match-child-anyformat-one-call-w8: 0.536 s
+flow round 8 match-child-anyformat-two-call-w8: 0.549 s
+flow round 8 match-inprocess-anyformat-one-call-w8: 0.327 s
+flow round 8 match-inprocess-anyformat-two-call-w8: 0.334 s
+flow round 8 match-reencoded-child-anyformat-one-call-w8: 0.685 s
+flow round 8 match-reencoded-child-anyformat-two-call-w8: 0.620 s
+flow round 8 match-reencoded-inprocess-anyformat-one-call-w8: 0.448 s
+flow round 8 match-reencoded-inprocess-anyformat-two-call-w8: 0.385 s
+== 2026-12-05T14:05:23.351Z flow round 9 load 1.90 1.97 1.56 max-cpu 6.2
+flow round 9 mismatch-child-anyformat-two-call-w8: 1.016 s
+flow round 9 mismatch-inprocess-anyformat-one-call-w8: 0.692 s
+flow round 9 mismatch-inprocess-anyformat-two-call-w8: 0.746 s
+flow round 9 match-child-anyformat-one-call-w1: 2.011 s
+flow round 9 match-child-anyformat-two-call-w1: 2.067 s
+flow round 9 match-inprocess-anyformat-one-call-w1: 0.440 s
+flow round 9 match-inprocess-anyformat-two-call-w1: 0.429 s
+flow round 9 match-reencoded-child-anyformat-one-call-w1: 2.805 s
+flow round 9 match-reencoded-child-anyformat-two-call-w1: 2.512 s
+flow round 9 match-reencoded-inprocess-anyformat-one-call-w1: 0.827 s
+flow round 9 match-reencoded-inprocess-anyformat-two-call-w1: 0.752 s
+flow round 9 mismatch-child-anyformat-one-call-w1: 4.969 s
+flow round 9 mismatch-child-anyformat-two-call-w1: 5.477 s
+flow round 9 mismatch-inprocess-anyformat-one-call-w1: 2.520 s
+flow round 9 mismatch-inprocess-anyformat-two-call-w1: 3.136 s
+flow round 9 match-child-anyformat-one-call-w8: 0.532 s
+flow round 9 match-child-anyformat-two-call-w8: 0.539 s
+flow round 9 match-inprocess-anyformat-one-call-w8: 0.330 s
+flow round 9 match-inprocess-anyformat-two-call-w8: 0.329 s
+flow round 9 match-reencoded-child-anyformat-one-call-w8: 0.655 s
+flow round 9 match-reencoded-child-anyformat-two-call-w8: 0.605 s
+flow round 9 match-reencoded-inprocess-anyformat-one-call-w8: 0.430 s
+flow round 9 match-reencoded-inprocess-anyformat-two-call-w8: 0.401 s
+flow round 9 mismatch-child-anyformat-one-call-w8: 1.024 s
+== 2026-12-05T14:05:58.610Z flow round 10 load 1.45 1.85 1.53 max-cpu 6.2
+flow round 10 mismatch-inprocess-anyformat-one-call-w8: 0.676 s
+flow round 10 mismatch-inprocess-anyformat-two-call-w8: 0.826 s
+flow round 10 match-child-anyformat-one-call-w1: 2.005 s
+flow round 10 match-child-anyformat-two-call-w1: 2.068 s
+flow round 10 match-inprocess-anyformat-one-call-w1: 0.427 s
+flow round 10 match-inprocess-anyformat-two-call-w1: 0.432 s
+flow round 10 match-reencoded-child-anyformat-one-call-w1: 2.830 s
+flow round 10 match-reencoded-child-anyformat-two-call-w1: 2.547 s
+flow round 10 match-reencoded-inprocess-anyformat-one-call-w1: 0.836 s
+flow round 10 match-reencoded-inprocess-anyformat-two-call-w1: 0.747 s
+flow round 10 mismatch-child-anyformat-one-call-w1: 4.945 s
+flow round 10 mismatch-child-anyformat-two-call-w1: 5.517 s
+flow round 10 mismatch-inprocess-anyformat-one-call-w1: 2.528 s
+flow round 10 mismatch-inprocess-anyformat-two-call-w1: 3.064 s
+flow round 10 match-child-anyformat-one-call-w8: 0.539 s
+flow round 10 match-child-anyformat-two-call-w8: 0.537 s
+flow round 10 match-inprocess-anyformat-one-call-w8: 0.328 s
+flow round 10 match-inprocess-anyformat-two-call-w8: 0.330 s
+flow round 10 match-reencoded-child-anyformat-one-call-w8: 0.677 s
+flow round 10 match-reencoded-child-anyformat-two-call-w8: 0.639 s
+flow round 10 match-reencoded-inprocess-anyformat-one-call-w8: 0.452 s
+flow round 10 match-reencoded-inprocess-anyformat-two-call-w8: 0.393 s
+flow round 10 mismatch-child-anyformat-one-call-w8: 0.960 s
+flow round 10 mismatch-child-anyformat-two-call-w8: 1.129 s
+== 2026-12-05T14:06:34.059Z flow round 11 load 4.13 2.36 1.71 max-cpu 6.2
+flow round 11 mismatch-inprocess-anyformat-two-call-w8: 0.748 s
+flow round 11 match-child-anyformat-one-call-w1: 2.060 s
+flow round 11 match-child-anyformat-two-call-w1: 2.026 s
+flow round 11 match-inprocess-anyformat-one-call-w1: 0.429 s
+flow round 11 match-inprocess-anyformat-two-call-w1: 0.338 s
+flow round 11 match-reencoded-child-anyformat-one-call-w1: 2.843 s
+flow round 11 match-reencoded-child-anyformat-two-call-w1: 2.525 s
+flow round 11 match-reencoded-inprocess-anyformat-one-call-w1: 0.836 s
+flow round 11 match-reencoded-inprocess-anyformat-two-call-w1: 0.771 s
+flow round 11 mismatch-child-anyformat-one-call-w1: 4.942 s
+flow round 11 mismatch-child-anyformat-two-call-w1: 5.488 s
+flow round 11 mismatch-inprocess-anyformat-one-call-w1: 2.579 s
+flow round 11 mismatch-inprocess-anyformat-two-call-w1: 3.069 s
+flow round 11 match-child-anyformat-one-call-w8: 0.532 s
+flow round 11 match-child-anyformat-two-call-w8: 0.537 s
+flow round 11 match-inprocess-anyformat-one-call-w8: 0.323 s
+flow round 11 match-inprocess-anyformat-two-call-w8: 0.323 s
+flow round 11 match-reencoded-child-anyformat-one-call-w8: 0.667 s
+flow round 11 match-reencoded-child-anyformat-two-call-w8: 0.635 s
+flow round 11 match-reencoded-inprocess-anyformat-one-call-w8: 0.456 s
+flow round 11 match-reencoded-inprocess-anyformat-two-call-w8: 0.404 s
+flow round 11 mismatch-child-anyformat-one-call-w8: 0.965 s
+flow round 11 mismatch-child-anyformat-two-call-w8: 1.142 s
+flow round 11 mismatch-inprocess-anyformat-one-call-w8: 0.832 s
+flow	match-child-anyformat-one-call-w8	mean 0.538	median 0.536	sd 0.008	min 0.532	max 0.558
+flow	match-child-anyformat-two-call-w8	mean 0.539	median 0.538	sd 0.007	min 0.530	max 0.549
+flow	match-inprocess-anyformat-one-call-w8	mean 0.330	median 0.330	sd 0.003	min 0.323	max 0.334
+flow	match-inprocess-anyformat-two-call-w8	mean 0.330	median 0.330	sd 0.003	min 0.323	max 0.334
+flow	match-reencoded-child-anyformat-one-call-w8	mean 0.671	median 0.671	sd 0.010	min 0.655	max 0.685
+flow	match-reencoded-child-anyformat-two-call-w8	mean 0.623	median 0.619	sd 0.013	min 0.605	max 0.642
+flow	match-reencoded-inprocess-anyformat-one-call-w8	mean 0.450	median 0.452	sd 0.011	min 0.430	max 0.470
+flow	match-reencoded-inprocess-anyformat-two-call-w8	mean 0.397	median 0.399	sd 0.007	min 0.385	max 0.404
+flow	mismatch-child-anyformat-one-call-w8	mean 0.980	median 0.963	sd 0.032	min 0.954	max 1.049
+flow	mismatch-child-anyformat-two-call-w8	mean 1.084	median 1.077	sd 0.060	min 1.013	max 1.163
+flow	mismatch-inprocess-anyformat-one-call-w8	mean 0.702	median 0.680	sd 0.052	min 0.671	max 0.832
+flow	mismatch-inprocess-anyformat-two-call-w8	mean 0.795	median 0.776	sd 0.057	min 0.741	max 0.892
+flow	match-child-anyformat-one-call-w1	mean 2.029	median 2.028	sd 0.021	min 2.005	max 2.065
+flow	match-child-anyformat-two-call-w1	mean 2.038	median 2.032	sd 0.019	min 2.010	max 2.068
+flow	match-inprocess-anyformat-one-call-w1	mean 0.411	median 0.428	sd 0.040	min 0.336	max 0.440
+flow	match-inprocess-anyformat-two-call-w1	mean 0.411	median 0.429	sd 0.041	min 0.331	max 0.440
+flow	match-reencoded-child-anyformat-one-call-w1	mean 2.833	median 2.836	sd 0.039	min 2.779	max 2.903
+flow	match-reencoded-child-anyformat-two-call-w1	mean 2.542	median 2.537	sd 0.034	min 2.497	max 2.599
+flow	match-reencoded-inprocess-anyformat-one-call-w1	mean 0.832	median 0.835	sd 0.019	min 0.799	max 0.860
+flow	match-reencoded-inprocess-anyformat-two-call-w1	mean 0.743	median 0.751	sd 0.021	min 0.707	max 0.771
+flow	mismatch-child-anyformat-one-call-w1	mean 4.953	median 4.953	sd 0.018	min 4.929	max 4.987
+flow	mismatch-child-anyformat-two-call-w1	mean 5.480	median 5.481	sd 0.027	min 5.435	max 5.517
+flow	mismatch-inprocess-anyformat-one-call-w1	mean 2.548	median 2.542	sd 0.030	min 2.517	max 2.601
+flow	mismatch-inprocess-anyformat-two-call-w1	mean 3.057	median 3.058	sd 0.042	min 3.003	max 3.136

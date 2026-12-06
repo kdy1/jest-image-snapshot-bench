@@ -1,0 +1,94 @@
+{
+ "name": "workers1-slow",
+ "warmup": 1,
+ "runs": 4,
+ "interleaved": true,
+ "rounds": [
+  {
+   "round": 0,
+   "at": "2026-12-05T17:13:55.345Z",
+   "load": "1.12 1.20 1.39",
+   "maxCpu": 50.0
+  },
+  {
+   "round": 1,
+   "at": "2026-12-05T17:19:38.536Z",
+   "load": "1.04 1.11 1.29",
+   "maxCpu": 6.1
+  },
+  {
+   "round": 2,
+   "at": "2026-12-05T17:25:24.759Z",
+   "load": "1.08 1.08 1.21",
+   "maxCpu": 6.1
+  },
+  {
+   "round": 3,
+   "at": "2026-12-05T17:31:06.666Z",
+   "load": "1.06 1.12 1.18",
+   "maxCpu": 6.1
+  },
+  {
+   "round": 4,
+   "at": "2026-12-05T17:36:52.181Z",
+   "load": "1.12 1.14 1.17",
+   "maxCpu": 6.1
+  }
+ ],
+ "results": [
+  {
+   "command": "mismatch-inprocess-stock-w1",
+   "shell": "BENCH_JEST_WORKERS=1 <repo>/run.sh jest stock mismatch inprocess",
+   "n": 4,
+   "mean": 338.15792740775,
+   "median": 338.978854178,
+   "p95": 339.48958789035,
+   "min": 335.106098839,
+   "max": 339.567902436,
+   "stddev": 2.054141642894116,
+   "cv": 0.006074503882374573,
+   "times": [
+    339.567902436,
+    335.106098839,
+    338.911902891,
+    339.045805465
+   ]
+  },
+  {
+   "command": "mismatch-inprocess-anyformat-w1",
+   "shell": "BENCH_JEST_WORKERS=1 <repo>/run.sh jest anyformat mismatch inprocess",
+   "n": 4,
+   "mean": 3.08471835075,
+   "median": 3.0492272265,
+   "p95": 3.1757102762500002,
+   "min": 3.043340045,
+   "max": 3.197078905,
+   "stddev": 0.07508770854391708,
+   "cv": 0.024341836111442947,
+   "times": [
+    3.043833073,
+    3.197078905,
+    3.05462138,
+    3.043340045
+   ]
+  },
+  {
+   "command": "mismatch-inprocess-anyformat-rayon1-w1",
+   "shell": "BENCH_JEST_WORKERS=1 RAYON_NUM_THREADS=1 <repo>/run.sh jest anyformat mismatch inprocess",
+   "n": 4,
+   "mean": 3.574360111,
+   "median": 3.582504208,
+   "p95": 3.59791097475,
+   "min": 3.533717549,
+   "max": 3.598714479,
+   "stddev": 0.029513872119562388,
+   "cv": 0.008257106503828257,
+   "times": [
+    3.598714479,
+    3.593357784,
+    3.533717549,
+    3.571650632
+   ]
+  }
+ ]
+}
